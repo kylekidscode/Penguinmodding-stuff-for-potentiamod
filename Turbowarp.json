@@ -1,0 +1,2407 @@
+{
+  "information": {
+    "name": "TurboWarp",
+    "tag": "tw",
+    "source": "https://extensions.turbowarp.org/",
+    "color": "#00c3ff",
+    "icon": "https://potentiamod.github.io/static/assets/a0e856f32e8f5a09e179352d449b0a68.svg"
+  },
+  "extensions": [
+    {
+      "slug": "extensions/TheShovel/shoveldebugger",
+      "id": "shoveldebugger",
+      "name": "Shovel Debugger",
+      "description": "Shovel's improved and feature rich debugger!",
+      "image": "images/TheShovel/thumbnail-shoveldebugger.avif",
+      "by": [
+        {
+          "name": "TheShovel",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/Ikelene/serverStorageExtension",
+      "id": "serverStorageExtension",
+      "name": "Server Storage",
+      "description": "Similar to the server storage blocks in the 'Storage' extension, but with a better server uptime and non-global keys. Did you know the server is open source?",
+      "image": "images/Ikelene/serverStorageIMG.avif",
+      "by": [
+        {
+          "name": "Ikelene",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/Gen1x/storage_plus",
+      "id": "storage_plus",
+      "name": "Storage Plus",
+      "description": "A storage extension with many more features. Featuring server storage (with a fast server), local storage and more!",
+      "image": "images/Gen1x/storage_plus.avif",
+      "by": [
+        {
+          "name": "G1nX",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/TheShovel/qoan-renderer",
+      "id": "qoan-renderer",
+      "name": "MotionSprite",
+      "description": "An advanced math-based animation system",
+      "image": "images/TheShovel/thumbnail-motionsprite.avif",
+      "by": [
+        {
+          "name": "TheShovel",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/Gen1x/iris-text",
+      "id": "iristext",
+      "name": "Iris Text",
+      "description": "A heavily-expanded text engine loosely based on Animated Text! Adds support for rich text, per-character control, and more!",
+      "image": "images/Gen1x/iris-text.avif",
+      "by": [
+        {
+          "name": "G1nX",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/pooiod/Box2D",
+      "id": "Box2D",
+      "name": "Boxed Physics",
+      "description": "Implements the Box2D physics engine into PenguinMod, adding joints, springs, etc. This is different from TurboWarp's implementation.",
+      "image": "images/pooiod/B2Dimg.svg",
+      "by": [
+        {
+          "name": "pooiod7",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/Gen1x/lighting",
+      "id": "lighting",
+      "name": "Lighting",
+      "description": "A fast, powerful and easy-to-use lighting engine powered by WebGL!",
+      "image": "images/Gen1x/lighting.avif",
+      "by": [
+        {
+          "name": "G1nX",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/ObviousAlexC/3DMath",
+      "id": "3DMath",
+      "name": "3D Math",
+      "description": "A handful of utilities for making your own sprite-based 3D engine.",
+      "image": "images/ObviousAlexC/3DMath.svg",
+      "by": [
+        {
+          "name": "pinksheep2917",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/MubiLop/icastrays",
+      "id": "icastrays",
+      "name": "iCastRays",
+      "description": "Cast rays into other sprites in your project.",
+      "image": "images/MubiLop/icastrays.svg",
+      "by": [
+        {
+          "name": "cicerorph",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/derpygamer2142/gpusb3",
+      "id": "gpusb3",
+      "name": "GPU.sb3",
+      "description": "Use WebGPU compute shaders to accelerate your projects. Use Pen+ for rendering, not this.",
+      "image": "images/derpygamer2142/gpusb3.png",
+      "by": [
+        {
+          "name": "insanetaco2000",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/Gen1x/beat_sync",
+      "id": "beat_sync",
+      "name": "Beat Sync",
+      "description": "An extension designed to let you sync anything in your project to a musical beat, with incredible precision.",
+      "image": "images/Gen1x/beat_sync.avif",
+      "by": [
+        {
+          "name": "G1nX",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/skyhigh173/object",
+      "id": "object",
+      "name": "Object",
+      "description": "Handle large JSON files at an extreme speed.",
+      "image": "images/skyhigh173/object.svg",
+      "by": [
+        {
+          "name": "skyhigh173",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/0znzw/ScopeVars",
+      "id": "ScopeVars",
+      "name": "Scope Variable",
+      "description": "Manage your variables in a block-like structure.",
+      "image": "images/0znzw/ScopeVars.avif",
+      "by": [
+        {
+          "name": "yuri-kiss",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/steve0greatness/timers",
+      "id": "timers",
+      "name": "Extra Timers",
+      "description": "Allows for the creation and management of additional timer blocks.",
+      "image": "images/steve0greatness/timers.svg",
+      "by": [
+        {
+          "name": "Steve0Greatness",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/pooiod/Dictation",
+      "id": "Dictation",
+      "name": "Dictation",
+      "description": "Convert your voice into text. (not supported in all browsers)",
+      "image": "images/pooiod/Dictation.svg",
+      "by": [
+        {
+          "name": "pooiod7",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/TheShovel/doodlerec",
+      "id": "doodlerec",
+      "name": "Doodle Recognition",
+      "description": "A implementation of Google's Quick Draw image vision model",
+      "image": "images/TheShovel/thumbnail-doodlerec.avif",
+      "by": [
+        {
+          "name": "TheShovel",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/sourdoggy/stylus extension",
+      "id": "stylus extension",
+      "name": "Stylus",
+      "description": "Get the pressure and tilt of a stylus or graphic tablet",
+      "image": "images/sourdoggy/stylus_ext.avif",
+      "by": [
+        {
+          "name": "sourdoggy",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/PuzzlingGGG/ttsrV2",
+      "id": "ttsrV2",
+      "name": "Text To Speech: Redone",
+      "description": "A better alternitive to the base text to speech extension. Powered by the TTStool API",
+      "image": "images/PuzzlingGGG/tts.avif",
+      "by": [
+        {
+          "name": "PuzzlingGGG",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/MikeDev101/cloudlink",
+      "id": "cloudlink",
+      "name": "CloudLink",
+      "description": "A powerful WebSocket extension for Scratch. Allows for online connectivity to servers for things like multiplayer.",
+      "image": "images/MikeDev101/cloudlink.svg",
+      "by": [
+        {
+          "name": "MikeDev101",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/MikeDev101/e2ee",
+      "id": "e2ee",
+      "name": "E2EE",
+      "description": "A general-purpose E2EE (End-to-End Encryption) extension for Scratch.",
+      "image": "images/MikeDev101/e2ee.svg",
+      "by": [
+        {
+          "name": "MikeDev101",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/MikeDev101/webrtc",
+      "id": "webrtc",
+      "name": "WebRTC",
+      "description": "A barebones WebRTC implementation.",
+      "image": "images/MikeDev101/webrtc.svg",
+      "by": [
+        {
+          "name": "MikeDev101",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/MubiLop/spritesheeter",
+      "id": "spritesheeter",
+      "name": "Spritesheeter",
+      "description": "Load and manipulate spritesheets with customizable frames and XML support",
+      "image": "images/MubiLop/spritesheeter.avif",
+      "by": [
+        {
+          "name": "cicerorph",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/dumzdev/removebg",
+      "id": "removebg",
+      "name": "Background Remover",
+      "description": "Removes background from images.",
+      "image": "images/dumzdev/removebgbanner.svg",
+      "by": [
+        {
+          "name": "dumzdev",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/MubiLop/penguinhook",
+      "id": "MubiLop/penguinhook",
+      "name": "PenguinHook",
+      "description": "Send Webhook requests, that can be Discord or any type of webhook.",
+      "image": "images/MubiLop/penguinhook.avif",
+      "by": [
+        {
+          "name": "cicerorph",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/MubiLop/numutils",
+      "id": "MubiLop/numutils",
+      "name": "Number Utilities",
+      "description": "Adds blocks for number formatting and manipulation.",
+      "image": "images/MubiLop/numutils.avif",
+      "by": [
+        {
+          "name": "cicerorph",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/jwklong/mathematics",
+      "id": "mathematics",
+      "name": "Mathematics",
+      "description": "Complicated maths extension for nerds.",
+      "image": "images/jwklong/mathematics.avif",
+      "by": [
+        {
+          "name": "jwklong",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/qxsck/big-decimal",
+      "id": "big-decimal",
+      "name": "Big Decimal",
+      "description": "High precision operations. (Support decimals)",
+      "image": "images/qxsck/big-decimal.svg",
+      "by": [
+        {
+          "name": "qxsck",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/ddededodediamante/dateFormatV2",
+      "id": "dateFormatV2",
+      "name": "Date Format",
+      "description": "Manage, format and compare dates.",
+      "image": "images/ddededodediamante/dateFormat.svg",
+      "by": [
+        {
+          "name": "ddededodediamante",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/Embin/embintranslation",
+      "id": "Embin/embintranslation",
+      "name": "Translation Keys",
+      "description": "Use translation keys in your projects for multi-language support",
+      "image": "images/Embin/embintranslation.avif",
+      "by": [
+        {
+          "name": "embinmc",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/DogeisCut/YetAnotherStringExtension",
+      "id": "YetAnotherStringExtension",
+      "name": "Yet Another String Extension",
+      "description": "A small collection of utilty blocks intended to make managing strings much, much easier.",
+      "image": "images/DogeisCut/YetAnotherStringExtension.svg",
+      "by": [
+        {
+          "name": "DogeisCut",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/DogeisCut/dogeiscutRegularExpressions",
+      "id": "dogeiscutRegularExpressions",
+      "name": "Regular Expressions",
+      "description": "Create, modify, filter, and more with the new regular expression type.",
+      "image": "images/DogeisCut/dogeiscutRegularExpressions.svg",
+      "by": [
+        {
+          "name": "DogeisCut",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/DogeisCut/dogeiscutSet",
+      "id": "dogeiscutSet",
+      "name": "Sets",
+      "description": "Store non-repeating, unordered data super efficiently in sets.",
+      "image": "images/DogeisCut/dogeiscutSet.svg",
+      "by": [
+        {
+          "name": "DogeisCut",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/Div/divIterators",
+      "id": "divIterators",
+      "name": "Iterators",
+      "description": "Transform and iterate over different types of collections and more.",
+      "image": "images/Div/divIterators.svg",
+      "by": [
+        {
+          "name": "Dicuo",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/Div/divAlgEffects",
+      "id": "divAlgEffects",
+      "name": "Algebraic Effects",
+      "description": "Intercept custom actions in your scripts to pause, resume, or redirect their flow using modular handlers.",
+      "image": "images/Div/divAlgEffects.svg",
+      "by": [
+        {
+          "name": "Dicuo",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/Div/divVecQuat",
+      "id": "divVecQuat",
+      "name": "3D Vectors & Quaternions",
+      "description": "Perform 3D Math and Rotations with Vectors and Quaternions",
+      "image": "images/Div/divVecQuat.svg",
+      "by": [
+        {
+          "name": "Dicuo",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/Faunks/Blobs",
+      "id": "Blobs",
+      "name": "Blobs",
+      "description": "An extension made for handling blobs which can be used to store files. Allows to easily make blobs for the Js extension",
+      "image": "images/Faunks/Blobs.avif",
+      "by": [
+        {
+          "name": "Faunks",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/Gen1x/random_utils",
+      "id": "random_utils",
+      "name": "Random Utilities",
+      "description": "Many blocks related to generating random values, including seed-based number generation, true number generation, UUID's, random strings, etc.",
+      "image": "images/Gen1x/randomutils.avif",
+      "by": [
+        {
+          "name": "G1nX",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/MubiLop/toastnotifs",
+      "id": "toastnotifs",
+      "name": "Toast Notifications",
+      "description": "Did you want alerts? Notifications that are easily customizable? This is the only and best notification extension!",
+      "image": "images/MubiLop/toastnotifs.avif",
+      "by": [
+        {
+          "name": "cicerorph",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/LordCat0/ProjectInterfaces",
+      "id": "ProjectInterfaces",
+      "name": "Project Interfaces",
+      "description": "Effortlessly create intuitive graphical user interfaces in your projects.",
+      "image": "images/LordCat0/ProjectInterfaces.avif",
+      "by": [
+        {
+          "name": "LordCat0",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/justablock/gitpenguin",
+      "id": "gitpenguin",
+      "name": "Git Penguin",
+      "description": "Make requests and control the files for your GitHub repository.",
+      "image": "images/justablock/gitpenguin.avif",
+      "by": [
+        {
+          "name": "justablock",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/SammerLOL/pangapi",
+      "id": "pangapi",
+      "name": "Pang API",
+      "description": "Fetch information from the PenguinMod API.",
+      "image": "images/SammerLOL/pangapi.avif",
+      "by": [
+        {
+          "name": "oc9x97",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/RubyDevs/turboweather",
+      "id": "turboweather",
+      "name": "TurboWeather",
+      "description": "Show weather and location data for any place in our world. Data that could be used for doxxing is deleted from results.",
+      "image": "images/RubyDevs/turboweather.avif",
+      "by": [
+        {
+          "name": "RubyDevs",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/bruhbeast-pixel/CockatielLocation",
+      "id": "CockatielLocation",
+      "name": "Cockatiel Location",
+      "description": "Fetch Users' IP Addresses and Location.",
+      "image": "images/bruhbeast-pixel/CockatielLocation.svg",
+      "by": [
+        {
+          "name": "bruhbeast-pixel",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/NamelessCat/corsproxy",
+      "id": "corsproxy",
+      "name": "CORS Proxy",
+      "description": "Accessible CORS Proxies for fetching information with PenguinMod.",
+      "image": "images/NamelessCat/corsproxy.avif",
+      "by": [
+        {
+          "name": "NamelessCat",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/TheShovel/extexp",
+      "id": "extexp",
+      "name": "Extension Exposer",
+      "description": "Access the raw functions from other extensions.",
+      "image": "images/TheShovel/placeholder-extexp.avif",
+      "by": [
+        {
+          "name": "TheShovel",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/Ashime/MoreFields",
+      "id": "MoreFields",
+      "name": "More Fields",
+      "description": "Custom Field Types",
+      "image": "images/0znzw/MoreFields.avif",
+      "by": [
+        {
+          "name": "yuri-kiss",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/DogeisCut/BeepBoxPlayer",
+      "id": "DogeisCut/BeepBoxPlayer",
+      "name": "Beepbox Player",
+      "description": "Play, edit, and read songs from any BeepBox mod directly from the URL or JSON!",
+      "image": "images/DogeisCut/BeepBoxPlayer.svg",
+      "by": [
+        {
+          "name": "DogeisCut",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/Anonymous_cat1/updateFile",
+      "id": "updateFile",
+      "name": "Update File (Direct Access)",
+      "description": "A simple extension that uses the File System Access API to update files dynamically.",
+      "image": "images/Anonymous_cat1/updateFile.svg",
+      "by": [
+        {
+          "name": "Anonymous-cat1",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/MubiLop/yeetyourfiles",
+      "id": "yeetyourfiles",
+      "name": "YeetYourFiles",
+      "description": "Upload files to the cloud by throwing it to outer space!",
+      "image": "images/MubiLop/yeetyourfiles.png",
+      "by": [
+        {
+          "name": "cicerorph",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/Codefoxy/cfupload",
+      "id": "cfupload.svg",
+      "name": "File Upload",
+      "description": "Upload files to the Network, can also used with Files extension.",
+      "image": "images/Codefoxy/cfupload.svg",
+      "by": [
+        {
+          "name": "Codefoxy",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/pooiod/VideoSharing",
+      "id": "VideoSharing",
+      "name": "Video Sharing",
+      "description": "Share your screen or camera to your projects!",
+      "image": "images/pooiod/VideoSharing.svg",
+      "by": [
+        {
+          "name": "pooiod7",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/pooiod/WindowHasher",
+      "id": "WindowHasher",
+      "name": "WindowHasher",
+      "description": "Interact with URL hash: the part of the URL after a hashtag",
+      "image": "images/pooiod/WindowHasher.avif",
+      "by": [
+        {
+          "name": "pooiod7",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/pooiod/Scratchblocks",
+      "id": "Scratchblocks",
+      "name": "Scratchblocks",
+      "description": "Generate blocks in the Scratch3, or Scratch2 format.",
+      "image": "images/pooiod/Scratchblocks.svg",
+      "by": [
+        {
+          "name": "pooiod7",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/MubiLop/authpenguin",
+      "id": "authpenguin",
+      "name": "AuthPenguin",
+      "description": "Authenticate with anything and everything!",
+      "image": "images/MubiLop/authpenguin.avif",
+      "by": [
+        {
+          "name": "cicerorph",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/Ikelene/googleAuthExtension",
+      "id": "googleAuthExtension",
+      "name": "Google Auth",
+      "description": "Login with Google to your projects. Allows getting a name, profile picture and email from the google account.",
+      "image": "images/Ikelene/ExtensionBanner.avif",
+      "by": [
+        {
+          "name": "Ikelene",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/NotHouse/DiscordAuth",
+      "id": "DiscordAuth",
+      "name": "Discord Auth",
+      "description": "Login with discord to your projects. Identify users by ID and username in a secure and easy way!",
+      "image": "images/NotHouse/DiscordAuth-banner.avif",
+      "by": [
+        {
+          "name": "enderhacker",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/bop_tw/Twitch",
+      "id": "Twitch",
+      "name": "Twitch",
+      "description": "Communicate with your Twitch Chat on PenguinMod!\n\nPenguinMod is not affiliated with Twitch.",
+      "image": "images/bop_tw/Twitch.avif",
+      "by": [
+        {
+          "name": "bop_tw",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/Gen1x/chess-ext",
+      "id": "chess-ext",
+      "name": "Chess",
+      "description": "A powerful extension that lets you manage a chessboard, customize it, use Stockfish 17 (via API), a local chess engine (Lozza) and much, MUCH more!",
+      "image": "images/Gen1x/chess-ext.avif",
+      "by": [
+        {
+          "name": "G1nX",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/Gen1x/CATS",
+      "id": "CATS",
+      "name": "CATS",
+      "description": "Blocks related to cats.",
+      "image": "images/Gen1x/cats.avif",
+      "by": [
+        {
+          "name": "G1nX",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/WAYLIVES/FreeServers",
+      "id": "FreeServers",
+      "name": "Free Servers",
+      "description": "Here you can find a free server for your projects. And also check whether it is working now or not.",
+      "image": "images/WAYLIVES/FreeServersIMG.svg",
+      "by": [
+        {
+          "name": "WAYLIVES",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/VeryGoodScratcher42/More-Types",
+      "id": "More-Types",
+      "name": "More Types",
+      "description": "Adds more value types to PenguinMod, implementing Functions, Objects, Arrays, Sets, Maps, Symbols and Nothing.",
+      "image": "images/VeryGoodScratcher42/More-Types.avif",
+      "by": [
+        {
+          "name": "VeryGoodScratcher42",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/TheShovel/oneko",
+      "id": "oneko",
+      "name": "oneko",
+      "description": "Cute cat that follows you on the block area.",
+      "image": "images/TheShovel/thumbnail-oneko.avif",
+      "by": [
+        {
+          "name": "TheShovel",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/MrRedstonia/counterplusplus",
+      "id": "counterplusplus",
+      "name": "Counter++",
+      "description": "Count anything, at any time, in PenguinMod!",
+      "image": "images/MrRedstonia/counterplusplus.avif",
+      "by": [
+        {
+          "name": "MrRedstonia",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/Monochromasity/howmanylines",
+      "id": "howmanylines",
+      "name": "How many lines?",
+      "description": "Blocks to determine the amount of new lines in a piece of text.",
+      "image": "images/Monochromasity/placeholder-howmanylines.avif",
+      "by": [
+        {
+          "name": "Monochromasity",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/Fruits555000/PaintUtils",
+      "id": "PaintUtils",
+      "name": "Paint Utils",
+      "description": "A colour extension that lets you mix colours.",
+      "image": "images/Fruits555000/PaintUtils.svg",
+      "by": [
+        {
+          "name": "Fruits555000",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/DogeisCut/Resolution",
+      "id": "Resolution",
+      "name": "Resolution",
+      "description": "Provides utility blocks that simplify the creation of projects with dynamic resolution support.",
+      "image": "images/DogeisCut/Resolution.svg",
+      "by": [
+        {
+          "name": "DogeisCut",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/gaimerI17/DeviceMotion",
+      "id": "deviceMotion",
+      "name": "Device Motion",
+      "description": "Use Device Motion API to get rotation or movement of the device. Works best on mobile devices. Thumbnail by Dillon.",
+      "image": "images/gaimerI17/DeviceMotion.avif",
+      "by": [
+        {
+          "name": "gaimerI",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/gaimerI17/crypto",
+      "id": "crypto",
+      "name": "Cryptography",
+      "description": "Hash, encrypt and verify values using various algorithms. Actual security not guaranteed",
+      "image": "images/gaimerI17/crypto.avif",
+      "by": [
+        {
+          "name": "gaimerI",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/NotHouse/OnlineCaptcha",
+      "id": "OnlineCaptcha",
+      "name": "Online Captcha",
+      "description": "Protect your project with simple, easy to use captcha implementation. Fully client-side, bypass-proof captcha solution!",
+      "image": "images/NotHouse/OnlineCaptcha-banner.avif",
+      "by": [
+        {
+          "name": "enderhacker",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/Gen1x/better_storage",
+      "id": "better_storage",
+      "name": "Better Storage",
+      "description": "Like PenguinMod's Storage Extension, but with a couple more features, and faster servers.",
+      "image": "images/Gen1x/betterstorage.avif",
+      "by": [
+        {
+          "name": "G1nX",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/Gen1x/mouth_washer",
+      "id": "mouth_washer",
+      "name": "Mouth Washer",
+      "description": "Includes many utilities related to cleaning bad words, swearing and profanity. Thought of as an extra layer of security for filtering messages.\n\n(ft. violet and jwklong)",
+      "image": "images/Gen1x/mw-placeholder.avif",
+      "by": [
+        {
+          "name": "G1nX",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/electricfuzzball_pm/firealarm",
+      "id": "firealarm",
+      "name": "Smoke Detector",
+      "description": "Plays a beep every 30 seconds.",
+      "image": "images/electricfuzzball_pm/firealarm.svg",
+      "by": [
+        {
+          "name": "ElectricFuzzball_PM",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/electricfuzzball_pm/StageBrah",
+      "id": "StageBrah",
+      "name": "Stage Brah",
+      "description": "Spawn Brah cats in your codespace!",
+      "image": "images/electricfuzzball_pm/StageBrah.svg",
+      "by": [
+        {
+          "name": "ElectricFuzzball_PM",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/electricfuzzball_pm/MIDI",
+      "id": "MIDI",
+      "name": "MIDI Controller",
+      "description": "Use a MIDI keyboard to interact with projects!",
+      "image": "images/electricfuzzball_pm/MIDI.svg",
+      "by": [
+        {
+          "name": "ElectricFuzzball_PM",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/AndrewGaming587/agBuffer",
+      "id": "agBuffer",
+      "name": "Array Buffers",
+      "description": "Read, parse, and write raw data efficiently using Array Buffers",
+      "image": "images/AndrewGaming587/agBuffer.svg",
+      "by": [
+        {
+          "name": "AndrewGaming587",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/electricfuzzball_pm/blackMold",
+      "id": "blackMold",
+      "name": "Black Mold",
+      "description": "mmmmm black mold",
+      "image": "images/electricfuzzball_pm/blackMold.svg",
+      "by": [
+        {
+          "name": "ElectricFuzzball_PM",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/NishiOwO/ode",
+      "id": "ODEE",
+      "name": "ODE",
+      "description": "3D physics using ODE.",
+      "image": "images/NishiOwO/ode.svg",
+      "by": [
+        {
+          "name": "NishiOwO",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/NishiOwO/turbosynth",
+      "id": "TurboSynth",
+      "name": "TurboSynth",
+      "description": "Synthesizer that uses TurboSynth.",
+      "image": "images/NishiOwO/turbosynth.svg",
+      "by": [
+        {
+          "name": "NishiOwO",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "extensions/NishiOwO/libxmp",
+      "id": "nishiowoLibxmpp",
+      "name": "Libxmp",
+      "description": "Play tracker modules using Libxmp.",
+      "image": "images/NishiOwO/libxmp.svg",
+      "by": [
+        {
+          "name": "NishiOwO",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "lab/text",
+      "id": "labText",
+      "name": "Text",
+      "description": "Text blocks.",
+      "image": "images/lab/text.svg",
+      "by": [
+        {
+          "name": "GarboMuffin",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "lab/face-sensing",
+      "id": "faceSensing",
+      "name": "Face Sensing",
+      "description": "Detect faces with your camera.",
+      "image": "images/lab/face-sensing.svg",
+      "by": [
+        {
+          "name": "GarboMuffin",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "lab/video-sprites",
+      "id": "videoSprites",
+      "name": "Video Sprites",
+      "description": "Turn your camera feed into sprites.",
+      "image": "images/lab/video-sprites.svg",
+      "by": [
+        {
+          "name": "GarboMuffin",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "stretch",
+      "id": "stretch",
+      "name": "Stretch",
+      "description": "Stretch sprites.",
+      "image": "images/stretch.svg",
+      "by": [
+        {
+          "name": "GarboMuffin",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "gamepad",
+      "id": "gamepad",
+      "name": "Gamepad",
+      "description": "Support for hardware game controllers and joysticks.",
+      "image": "images/gamepad.svg",
+      "by": [
+        {
+          "name": "GarboMuffin",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "box2d",
+      "id": "box2d",
+      "name": "Box2D Physics",
+      "description": "2D physics engine.",
+      "image": "images/box2d.svg",
+      "by": [
+        {
+          "name": "GarboMuffin",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "files",
+      "id": "files",
+      "name": "Files",
+      "description": "Read and write files directly on your device.",
+      "image": "images/files.svg",
+      "by": [
+        {
+          "name": "GarboMuffin",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "pointerlock",
+      "id": "pointerlock",
+      "name": "Pointer Lock",
+      "description": "Hide the mouse cursor and capture all mouse movements.",
+      "image": "images/pointerlock.svg",
+      "by": [
+        {
+          "name": "GarboMuffin",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "cursor",
+      "id": "cursor",
+      "name": "Mouse Cursor",
+      "description": "Customize mouse pointers and lock or hide the cursor.",
+      "image": "images/cursor.svg",
+      "by": [
+        {
+          "name": "GarboMuffin",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "runtime-options",
+      "id": "runtimeOptions",
+      "name": "Runtime Options",
+      "description": "Get and modify turbo mode, framerate, interpolation, clone limit, stage size, and more.",
+      "image": "images/runtime-options.svg",
+      "by": [
+        {
+          "name": "GarboMuffin",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "fetch",
+      "id": "fetch",
+      "name": "Fetch",
+      "description": "Make HTTP requests to external APIs and websites.",
+      "image": "images/fetch.svg",
+      "by": [
+        {
+          "name": "GarboMuffin",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "text",
+      "id": "text",
+      "name": "Text",
+      "description": "Advanced text manipulation.",
+      "image": "images/text.svg",
+      "by": [
+        {
+          "name": "GarboMuffin",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "local-storage",
+      "id": "localStorage",
+      "name": "Local Storage",
+      "description": "Store data persistently. Like cookies, but better.",
+      "image": "images/local-storage.svg",
+      "by": [
+        {
+          "name": "infernostars",
+          "link": null
+        },
+        {
+          "name": "GarboMuffin",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "true-fantom/base",
+      "id": "trueFantomBase",
+      "name": "Base Conversion",
+      "description": "Convert numbers between different bases.",
+      "image": "images/true-fantom/base.svg",
+      "by": [
+        {
+          "name": "true-fantom",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "bitwise",
+      "id": "bitwise",
+      "name": "Bitwise Operators",
+      "description": "Perform bitwise operations on numbers.",
+      "image": "images/bitwise.svg",
+      "by": [
+        {
+          "name": "GarboMuffin",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "Skyhigh173/bigint",
+      "id": "bigint",
+      "name": "BigInt",
+      "description": "Perform operations on arbitrarily large integers.",
+      "image": "images/Skyhigh173/bigint.svg",
+      "by": [
+        {
+          "name": "Skyhigh173",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "utilities",
+      "id": "utilities",
+      "name": "Utilities",
+      "description": "Various utility blocks.",
+      "image": "images/utilities.svg",
+      "by": [
+        {
+          "name": "GarboMuffin",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "Lily/Video",
+      "id": "lilyVideo",
+      "name": "Video Expanded",
+      "description": "Expanded video sensing blocks.",
+      "image": "images/Lily/Video.svg",
+      "by": [
+        {
+          "name": "Lily",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "iframe",
+      "id": "iframe",
+      "name": "Iframe",
+      "description": "Embed web pages in your projects.",
+      "image": "images/iframe.svg",
+      "by": [
+        {
+          "name": "GarboMuffin",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "Clay/htmlEncode",
+      "id": "htmlEncode",
+      "name": "HTML Encode",
+      "description": "Encode and decode HTML entities.",
+      "image": "images/Clay/htmlEncode.svg",
+      "by": [
+        {
+          "name": "Clay",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "Xeltalliv/clippingblending",
+      "id": "clippingBlending",
+      "name": "Clipping & Blending",
+      "description": "Advanced rendering effects.",
+      "image": "images/Xeltalliv/clippingblending.svg",
+      "by": [
+        {
+          "name": "Xeltalliv",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "clipboard",
+      "id": "clipboard",
+      "name": "Clipboard",
+      "description": "Read and write to the system clipboard.",
+      "image": "images/clipboard.svg",
+      "by": [
+        {
+          "name": "GarboMuffin",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "obviousAlexC/penPlus",
+      "id": "penPlus",
+      "name": "Pen+",
+      "description": "Advanced pen rendering.",
+      "image": "images/obviousAlexC/penPlus.svg",
+      "by": [
+        {
+          "name": "obviousAlexC",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "penplus",
+      "id": "penplusAlt",
+      "name": "Pen+",
+      "description": "Advanced pen rendering and shaders.",
+      "image": "images/penplus.svg",
+      "by": [
+        {
+          "name": "obviousAlexC",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "Xeltalliv/simple3D",
+      "id": "simple3D",
+      "name": "Simple 3D",
+      "description": "Render simple 3D graphics.",
+      "image": "images/Xeltalliv/simple3D.svg",
+      "by": [
+        {
+          "name": "Xeltalliv",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "Lily/Skins",
+      "id": "lilySkins",
+      "name": "Skins",
+      "description": "Change sprite appearances dynamically.",
+      "image": "images/Lily/Skins.svg",
+      "by": [
+        {
+          "name": "Lily",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "obviousAlexC/SensingPlus",
+      "id": "sensingPlus",
+      "name": "Sensing+",
+      "description": "Expanded sensing capabilities.",
+      "image": "images/obviousAlexC/SensingPlus.svg",
+      "by": [
+        {
+          "name": "obviousAlexC",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "CubesterYT/KeySimulation",
+      "id": "keySimulation",
+      "name": "Key Simulation",
+      "description": "Simulate key presses.",
+      "image": "images/CubesterYT/KeySimulation.svg",
+      "by": [
+        {
+          "name": "CubesterYT",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "Lily/ClonesPlus",
+      "id": "lilyClonesPlus",
+      "name": "Clones+",
+      "description": "Advanced clone management.",
+      "image": "images/Lily/ClonesPlus.svg",
+      "by": [
+        {
+          "name": "Lily",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "Lily/LooksPlus",
+      "id": "lilyLooksPlus",
+      "name": "Looks+",
+      "description": "Advanced looks blocks.",
+      "image": "images/Lily/LooksPlus.svg",
+      "by": [
+        {
+          "name": "Lily",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "Lily/MoreEvents",
+      "id": "lilyMoreEvents",
+      "name": "More Events",
+      "description": "Additional event blocks.",
+      "image": "images/Lily/MoreEvents.svg",
+      "by": [
+        {
+          "name": "Lily",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "SharkPool/Messages-Plus",
+      "id": "messagesPlus",
+      "name": "Messages Plus",
+      "description": "Expanded broadcast messaging features.",
+      "image": "images/SharkPool/Messages-Plus.svg",
+      "by": [
+        {
+          "name": "SharkPool",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "Lily/ListTools",
+      "id": "lilyListTools",
+      "name": "List Tools",
+      "description": "Advanced list manipulation tools.",
+      "image": "images/Lily/ListTools.svg",
+      "by": [
+        {
+          "name": "Lily",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "veggiecan/mobilekeyboard",
+      "id": "mobileKeyboard",
+      "name": "Mobile Keyboard",
+      "description": "Control the mobile software keyboard.",
+      "image": "images/veggiecan/mobilekeyboard.svg",
+      "by": [
+        {
+          "name": "veggiecan",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "NexusKitten/moremotion",
+      "id": "moreMotion",
+      "name": "More Motion",
+      "description": "Additional motion blocks.",
+      "image": "images/NexusKitten/moremotion.svg",
+      "by": [
+        {
+          "name": "NexusKitten",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "CubesterYT/WindowControls",
+      "id": "windowControls",
+      "name": "Window Controls",
+      "description": "Control window properties.",
+      "image": "images/CubesterYT/WindowControls.svg",
+      "by": [
+        {
+          "name": "CubesterYT",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "veggiecan/browserfullscreen",
+      "id": "browserFullscreen",
+      "name": "Browser Fullscreen",
+      "description": "Manage browser fullscreen state.",
+      "image": "images/veggiecan/browserfullscreen.svg",
+      "by": [
+        {
+          "name": "veggiecan",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "shreder95ua/resolution",
+      "id": "resolution",
+      "name": "Resolution",
+      "description": "Manage screen and stage resolution.",
+      "image": "images/shreder95ua/resolution.svg",
+      "by": [
+        {
+          "name": "shreder95ua",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "XmerOriginals/closecontrol",
+      "id": "closeControl",
+      "name": "Close Control",
+      "description": "Control application closing behavior.",
+      "image": "images/XmerOriginals/closecontrol.svg",
+      "by": [
+        {
+          "name": "XmerOriginals",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "navigator",
+      "id": "navigator",
+      "name": "Navigator",
+      "description": "Get browser and device information.",
+      "image": "images/navigator.svg",
+      "by": [
+        {
+          "name": "GarboMuffin",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "battery",
+      "id": "battery",
+      "name": "Battery Status",
+      "description": "Get device battery information.",
+      "image": "images/battery.svg",
+      "by": [
+        {
+          "name": "GarboMuffin",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "PwLDev/vibration",
+      "id": "vibration",
+      "name": "Vibration",
+      "description": "Trigger device vibration.",
+      "image": "images/PwLDev/vibration.svg",
+      "by": [
+        {
+          "name": "PwLDev",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "TheShovel/CustomStyles",
+      "id": "customStyles",
+      "name": "Custom Styles",
+      "description": "Apply custom CSS styles.",
+      "image": "images/TheShovel/CustomStyles.svg",
+      "by": [
+        {
+          "name": "TheShovel",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "TheShovel/ColorPicker",
+      "id": "colorPicker",
+      "name": "Color Picker",
+      "description": "Pick colors from the screen.",
+      "image": "images/TheShovel/ColorPicker.svg",
+      "by": [
+        {
+          "name": "TheShovel",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "NexusKitten/controlcontrols",
+      "id": "controlControls",
+      "name": "Control Controls",
+      "description": "Advanced flow control blocks.",
+      "image": "images/NexusKitten/controlcontrols.svg",
+      "by": [
+        {
+          "name": "NexusKitten",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "mdwalters/notifications",
+      "id": "notifications",
+      "name": "Notifications",
+      "description": "Show system notifications.",
+      "image": "images/mdwalters/notifications.svg",
+      "by": [
+        {
+          "name": "mdwalters",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "XeroName/Deltatime",
+      "id": "deltatime",
+      "name": "Delta Time",
+      "description": "Get frame delta time.",
+      "image": "images/XeroName/Deltatime.svg",
+      "by": [
+        {
+          "name": "XeroName",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "ar",
+      "id": "ar",
+      "name": "Augmented Reality",
+      "description": "AR motion tracking.",
+      "image": "images/ar.svg",
+      "by": [
+        {
+          "name": "GarboMuffin",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "encoding",
+      "id": "encoding",
+      "name": "Encoding",
+      "description": "Encode and decode strings.",
+      "image": "images/encoding.svg",
+      "by": [
+        {
+          "name": "-SIPC-",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "SharkPool/Tune-Shark-V3",
+      "id": "tuneSharkV3",
+      "name": "Tune Shark V3",
+      "description": "Advanced audio and music blocks.",
+      "image": "images/SharkPool/Tune-Shark-V3.svg",
+      "by": [
+        {
+          "name": "SharkPool",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "Lily/SoundExpanded",
+      "id": "lilySoundExpanded",
+      "name": "Sound Expanded",
+      "description": "Expanded sound controls.",
+      "image": "images/Lily/SoundExpanded.svg",
+      "by": [
+        {
+          "name": "Lily",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "Lily/TempVariables2",
+      "id": "lilyTempVariables2",
+      "name": "Temp Variables 2",
+      "description": "Manage temporary variables.",
+      "image": "images/Lily/TempVariables2.svg",
+      "by": [
+        {
+          "name": "Lily",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "Lily/MoreTimers",
+      "id": "lilyMoreTimers",
+      "name": "More Timers",
+      "description": "Additional timer controls.",
+      "image": "images/Lily/MoreTimers.svg",
+      "by": [
+        {
+          "name": "Lily",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "clouddata-ping",
+      "id": "clouddataPing",
+      "name": "Cloud Data Ping",
+      "description": "Ping cloud data servers.",
+      "image": "images/clouddata-ping.svg",
+      "by": [
+        {
+          "name": "GarboMuffin",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "cloudlink",
+      "id": "cloudlinkAlt",
+      "name": "CloudLink",
+      "description": "WebSocket networking.",
+      "image": "images/cloudlink.svg",
+      "by": [
+        {
+          "name": "MikeDev101",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "true-fantom/network",
+      "id": "trueFantomNetwork",
+      "name": "Network",
+      "description": "Advanced networking tools.",
+      "image": "images/true-fantom/network.svg",
+      "by": [
+        {
+          "name": "true-fantom",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "true-fantom/math",
+      "id": "trueFantomMath",
+      "name": "Advanced Math",
+      "description": "Advanced mathematical functions.",
+      "image": "images/true-fantom/math.svg",
+      "by": [
+        {
+          "name": "true-fantom",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "true-fantom/regexp",
+      "id": "trueFantomRegexp",
+      "name": "Regular Expressions",
+      "description": "RegEx pattern matching.",
+      "image": "images/true-fantom/regexp.svg",
+      "by": [
+        {
+          "name": "true-fantom",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "true-fantom/couplers",
+      "id": "trueFantomCouplers",
+      "name": "Couplers",
+      "description": "Data coupling blocks.",
+      "image": "images/true-fantom/couplers.svg",
+      "by": [
+        {
+          "name": "true-fantom",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "SamuelLouf/Geolocation",
+      "id": "geolocation",
+      "name": "Geolocation",
+      "description": "Get geographic location data.",
+      "image": "images/SamuelLouf/Geolocation.svg",
+      "by": [
+        {
+          "name": "SamuelLouf",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "DogeisCut/FormatNumbers",
+      "id": "formatNumbers",
+      "name": "Format Numbers",
+      "description": "Format numbers with custom patterns.",
+      "image": "images/DogeisCut/FormatNumbers.svg",
+      "by": [
+        {
+          "name": "DogeisCut",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "Lily/AllMenus",
+      "id": "lilyAllMenus",
+      "name": "All Menus",
+      "description": "Access all block menus.",
+      "image": "images/Lily/AllMenus.svg",
+      "by": [
+        {
+          "name": "Lily",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "Lily/HackedBlocks",
+      "id": "lilyHackedBlocks",
+      "name": "Hacked Blocks",
+      "description": "Special customized blocks.",
+      "image": "images/Lily/HackedBlocks.svg",
+      "by": [
+        {
+          "name": "Lily",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "Lily/Cast",
+      "id": "lilyCast",
+      "name": "Cast",
+      "description": "Type casting blocks.",
+      "image": "images/Lily/Cast.svg",
+      "by": [
+        {
+          "name": "Lily",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "-SIPC-/time",
+      "id": "sipcTime",
+      "name": "Time",
+      "description": "Advanced time manipulation.",
+      "image": "images/-SIPC-/time.svg",
+      "by": [
+        {
+          "name": "-SIPC-",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "-SIPC-/consoles",
+      "id": "sipcConsoles",
+      "name": "Consoles",
+      "description": "Console logging utilities.",
+      "image": "images/-SIPC-/consoles.svg",
+      "by": [
+        {
+          "name": "-SIPC-",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "ZXMushroom63/searchApi",
+      "id": "searchApi",
+      "name": "Search API",
+      "description": "Perform web searches from projects.",
+      "image": "images/ZXMushroom63/searchApi.svg",
+      "by": [
+        {
+          "name": "ZXMushroom63",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "TheShovel/ShovelUtils",
+      "id": "shovelUtils",
+      "name": "Shovel Utils",
+      "description": "General utility blocks by TheShovel.",
+      "image": "images/TheShovel/ShovelUtils.svg",
+      "by": [
+        {
+          "name": "TheShovel",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "Lily/Assets",
+      "id": "lilyAssets",
+      "name": "Assets",
+      "description": "Manage project assets programmatically.",
+      "image": "images/Lily/Assets.svg",
+      "by": [
+        {
+          "name": "Lily",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "SharkPool/Font-Manager",
+      "id": "fontManager",
+      "name": "Font Manager",
+      "description": "Manage custom fonts.",
+      "image": "images/SharkPool/Font-Manager.svg",
+      "by": [
+        {
+          "name": "SharkPool",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "DNin/wake-lock",
+      "id": "wakeLock",
+      "name": "Wake Lock",
+      "description": "Prevent screen from sleeping.",
+      "image": "images/DNin/wake-lock.svg",
+      "by": [
+        {
+          "name": "DNin",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "Skyhigh173/json",
+      "id": "json",
+      "name": "JSON",
+      "description": "Handle JSON strings and arrays.",
+      "image": "images/Skyhigh173/json.svg",
+      "by": [
+        {
+          "name": "Skyhigh173",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "mbw/xml",
+      "id": "xml",
+      "name": "XML",
+      "description": "Parse and generate XML data.",
+      "image": "images/mbw/xml.svg",
+      "by": [
+        {
+          "name": "mbw",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "numerical-encoding-2",
+      "id": "numericalEncoding2",
+      "name": "Numerical Encoding",
+      "description": "Encode text into numbers.",
+      "image": "images/numerical-encoding-2.svg",
+      "by": [
+        {
+          "name": "GarboMuffin",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "cs2627883/numericalencoding",
+      "id": "csNumericalEncoding",
+      "name": "Numerical Encoding",
+      "description": "Alternate numerical encoding implementation.",
+      "image": "images/cs2627883/numericalencoding.svg",
+      "by": [
+        {
+          "name": "cs2627883",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "SharkPool/Camera",
+      "id": "sharkpoolCamera",
+      "name": "Camera",
+      "description": "Advanced camera controls.",
+      "image": "images/SharkPool/Camera.svg",
+      "by": [
+        {
+          "name": "SharkPool",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "DT/cameracontrols",
+      "id": "cameraControls",
+      "name": "Camera Controls",
+      "description": "Control camera view and zoom.",
+      "image": "images/DT/cameracontrols.svg",
+      "by": [
+        {
+          "name": "DT",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "TheShovel/CanvasEffects",
+      "id": "canvasEffects",
+      "name": "Canvas Effects",
+      "description": "Apply visual effects to the canvas.",
+      "image": "images/TheShovel/CanvasEffects.svg",
+      "by": [
+        {
+          "name": "TheShovel",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "Longboost/color_channels",
+      "id": "colorChannels",
+      "name": "Color Channels",
+      "description": "Manipulate individual color channels.",
+      "image": "images/Longboost/color_channels.svg",
+      "by": [
+        {
+          "name": "Longboost",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "CST1229/zip",
+      "id": "zip",
+      "name": "ZIP",
+      "description": "Compress and decompress ZIP archives.",
+      "image": "images/CST1229/zip.svg",
+      "by": [
+        {
+          "name": "CST1229",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "CST1229/images",
+      "id": "cstImages",
+      "name": "Images",
+      "description": "Manipulate images programmatically.",
+      "image": "images/CST1229/images.svg",
+      "by": [
+        {
+          "name": "CST1229",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "TheShovel/LZ-String",
+      "id": "lzString",
+      "name": "LZ-String Compression",
+      "description": "Compress strings using LZ-string.",
+      "image": "images/TheShovel/LZ-String.svg",
+      "by": [
+        {
+          "name": "TheShovel",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "0832/rxFS2",
+      "id": "rxFS2",
+      "name": "rxFS2",
+      "description": "File system operations.",
+      "image": "images/0832/rxFS2.svg",
+      "by": [
+        {
+          "name": "0832",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "NexusKitten/sgrab",
+      "id": "sgrab",
+      "name": "SGrab",
+      "description": "Screen grabbing utilities.",
+      "image": "images/NexusKitten/sgrab.svg",
+      "by": [
+        {
+          "name": "NexusKitten",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "NOname-awa/graphics2d",
+      "id": "graphics2d",
+      "name": "Graphics 2D",
+      "description": "2D graphics rendering tools.",
+      "image": "images/NOname-awa/graphics2d.svg",
+      "by": [
+        {
+          "name": "NOname-awa",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "NOname-awa/more-comparisons",
+      "id": "moreComparisons",
+      "name": "More Comparisons",
+      "description": "Additional comparison operators.",
+      "image": "images/NOname-awa/more-comparisons.svg",
+      "by": [
+        {
+          "name": "NOname-awa",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "JeremyGamer13/tween",
+      "id": "tween",
+      "name": "Tween",
+      "description": "Smooth value transitions and animations.",
+      "image": "images/JeremyGamer13/tween.svg",
+      "by": [
+        {
+          "name": "JeremyGamer13",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "rixxyx",
+      "id": "rixxyx",
+      "name": "Rixxyx",
+      "description": "Custom utility extension.",
+      "image": "images/rixxyx.svg",
+      "by": [
+        {
+          "name": "rixxyx",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "Lily/lmsutils",
+      "id": "lilyLmsutils",
+      "name": "LMS Utils",
+      "description": "Learning management utilities.",
+      "image": "images/Lily/lmsutils.svg",
+      "by": [
+        {
+          "name": "Lily",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "qxsck/data-analysis",
+      "id": "dataAnalysis",
+      "name": "Data Analysis",
+      "description": "Analyze data sets.",
+      "image": "images/qxsck/data-analysis.svg",
+      "by": [
+        {
+          "name": "qxsck",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "qxsck/var-and-list",
+      "id": "varAndList",
+      "name": "Variables & Lists",
+      "description": "Advanced variable and list management.",
+      "image": "images/qxsck/var-and-list.svg",
+      "by": [
+        {
+          "name": "qxsck",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "vercte/dictionaries",
+      "id": "dictionaries",
+      "name": "Dictionaries",
+      "description": "Store data in key-value dictionaries.",
+      "image": "images/vercte/dictionaries.svg",
+      "by": [
+        {
+          "name": "vercte",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "godslayerakp/http",
+      "id": "godslayerakpHttp",
+      "name": "HTTP Client",
+      "description": "Make HTTP requests.",
+      "image": "images/godslayerakp/http.svg",
+      "by": [
+        {
+          "name": "godslayerakp",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "godslayerakp/ws",
+      "id": "godslayerakpWs",
+      "name": "WebSocket",
+      "description": "WebSocket communication client.",
+      "image": "images/godslayerakp/ws.svg",
+      "by": [
+        {
+          "name": "godslayerakp",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "CubesterYT/Webhooks",
+      "id": "cubesterWebhooks",
+      "name": "Webhooks",
+      "description": "Send webhook requests.",
+      "image": "images/CubesterYT/Webhooks.svg",
+      "by": [
+        {
+          "name": "CubesterYT",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "Lily/CommentBlocks",
+      "id": "lilyCommentBlocks",
+      "name": "Comment Blocks",
+      "description": "Blocks for code comments.",
+      "image": "images/Lily/CommentBlocks.svg",
+      "by": [
+        {
+          "name": "Lily",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "veggiecan/LongmanDictionary",
+      "id": "longmanDictionary",
+      "name": "Longman Dictionary",
+      "description": "Dictionary lookup tools.",
+      "image": "images/veggiecan/LongmanDictionary.svg",
+      "by": [
+        {
+          "name": "veggiecan",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "Alestore/nfcwarp",
+      "id": "nfcwarp",
+      "name": "NFC Warp",
+      "description": "NFC device reading utilities.",
+      "image": "images/Alestore/nfcwarp.svg",
+      "by": [
+        {
+          "name": "Alestore",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "NishiOwO/dectalk",
+      "id": "dectalk",
+      "name": "DECtalk",
+      "description": "Speech synthesizer blocks.",
+      "image": "images/NishiOwO/dectalk.svg",
+      "by": [
+        {
+          "name": "NishiOwO",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "steamworks",
+      "id": "steamworks",
+      "name": "Steamworks",
+      "description": "Integrate with Steam API.",
+      "image": "images/steamworks.svg",
+      "by": [
+        {
+          "name": "GarboMuffin",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "itchio",
+      "id": "itchio",
+      "name": "itch.io",
+      "description": "Integrate with itch.io API.",
+      "image": "images/itchio.svg",
+      "by": [
+        {
+          "name": "GarboMuffin",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "gamejolt",
+      "id": "gamejolt",
+      "name": "Game Jolt",
+      "description": "Integrate with Game Jolt API.",
+      "image": "images/gamejolt.svg",
+      "by": [
+        {
+          "name": "GarboMuffin",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "obviousAlexC/newgroundsIO",
+      "id": "newgroundsIO",
+      "name": "Newgrounds IO",
+      "description": "Integrate with Newgrounds API.",
+      "image": "images/obviousAlexC/newgroundsIO.svg",
+      "by": [
+        {
+          "name": "obviousAlexC",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "SamuelLouf/Wikipedia",
+      "id": "wikipedia",
+      "name": "Wikipedia",
+      "description": "Fetch articles and information from Wikipedia.",
+      "image": "images/SamuelLouf/Wikipedia.svg",
+      "by": [
+        {
+          "name": "SamuelLouf",
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "Lily/McUtils",
+      "id": "mcUtils",
+      "name": "McUtils",
+      "description": "Minecraft utility blocks.",
+      "image": "images/Lily/McUtils.svg",
+      "by": [
+        {
+          "name": "Lily",
+          "link": null
+        }
+      ]
+    }
+  ]
+}
