@@ -1,1 +1,1 @@
-# Penguinmodding-stuff-for-potentiamod
+# this is for potentiamod and nitro ide
