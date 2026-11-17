@@ -12,7 +12,7 @@
       "id": "labText",
       "name": "Animated Text",
       "description": "An easy way to display and animate text",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/lab/text.svg",
+      "image": "https://extensions.turbowarp.org/images/lab/text.svg",
       "by": [
         {
           "name": "GarboMuffin",
@@ -25,7 +25,7 @@
       "id": "faceSensing",
       "name": "Face Sensing",
       "description": "Detect faces with your camera.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/lab/face-sensing.svg",
+      "image": "https://extensions.turbowarp.org/images/lab/face-sensing.svg",
       "by": [
         {
           "name": "GarboMuffin",
@@ -38,7 +38,7 @@
       "id": "videoSprites",
       "name": "Video Sprites",
       "description": "Turn your camera feed into sprites.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/lab/video-sprites.svg",
+      "image": "https://extensions.turbowarp.org/images/lab/video-sprites.svg",
       "by": [
         {
           "name": "GarboMuffin",
@@ -51,7 +51,7 @@
       "id": "stretch",
       "name": "Stretch",
       "description": "Stretch sprites.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/stretch.svg",
+      "image": "https://extensions.turbowarp.org/images/stretch.svg",
       "by": [
         {
           "name": "GarboMuffin",
@@ -64,7 +64,7 @@
       "id": "gamepad",
       "name": "Gamepad",
       "description": "Support for hardware game controllers and joysticks.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/gamepad.svg",
+      "image": "https://extensions.turbowarp.org/images/gamepad.svg",
       "by": [
         {
           "name": "GarboMuffin",
@@ -77,7 +77,7 @@
       "id": "box2d",
       "name": "Box2D Physics",
       "description": "2D physics engine.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/box2d.svg",
+      "image": "https://extensions.turbowarp.org/images/box2d.svg",
       "by": [
         {
           "name": "GarboMuffin",
@@ -90,7 +90,7 @@
       "id": "files",
       "name": "Files",
       "description": "Read and write files directly on your device.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/files.svg",
+      "image": "https://extensions.turbowarp.org/images/files.svg",
       "by": [
         {
           "name": "GarboMuffin",
@@ -103,7 +103,7 @@
       "id": "pointerlock",
       "name": "Pointer Lock",
       "description": "Hide the mouse cursor and capture all mouse movements.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/pointerlock.svg",
+      "image": "https://extensions.turbowarp.org/images/pointerlock.svg",
       "by": [
         {
           "name": "GarboMuffin",
@@ -116,7 +116,7 @@
       "id": "cursor",
       "name": "Mouse Cursor",
       "description": "Customize mouse pointers and lock or hide the cursor.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/cursor.svg",
+      "image": "https://extensions.turbowarp.org/images/cursor.svg",
       "by": [
         {
           "name": "GarboMuffin",
@@ -129,7 +129,7 @@
       "id": "runtimeOptions",
       "name": "Runtime Options",
       "description": "Get and modify turbo mode, framerate, interpolation, clone limit, stage size, and more.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/runtime-options.svg",
+      "image": "https://extensions.turbowarp.org/images/runtime-options.svg",
       "by": [
         {
           "name": "GarboMuffin",
@@ -142,7 +142,7 @@
       "id": "fetch",
       "name": "Fetch",
       "description": "Make HTTP requests to external APIs and websites.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/fetch.svg",
+      "image": "https://extensions.turbowarp.org/images/fetch.svg",
       "by": [
         {
           "name": "GarboMuffin",
@@ -155,7 +155,7 @@
       "id": "text",
       "name": "Text",
       "description": "Advanced text manipulation.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/text.svg",
+      "image": "https://extensions.turbowarp.org/images/text.svg",
       "by": [
         {
           "name": "GarboMuffin",
@@ -168,7 +168,7 @@
       "id": "localStorage",
       "name": "Local Storage",
       "description": "Store data persistently. Like cookies, but better.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/local-storage.svg",
+      "image": "https://extensions.turbowarp.org/images/local-storage.svg",
       "by": [
         {
           "name": "infernostars",
@@ -185,7 +185,7 @@
       "id": "trueFantomBase",
       "name": "Base Conversion",
       "description": "Convert numbers between different bases.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/true-fantom/base.svg",
+      "image": "https://extensions.turbowarp.org/images/true-fantom/base.svg",
       "by": [
         {
           "name": "true-fantom",
@@ -198,7 +198,7 @@
       "id": "bitwise",
       "name": "Bitwise Operators",
       "description": "Perform bitwise operations on numbers.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/bitwise.svg",
+      "image": "https://extensions.turbowarp.org/images/bitwise.svg",
       "by": [
         {
           "name": "GarboMuffin",
@@ -211,7 +211,7 @@
       "id": "bigint",
       "name": "BigInt",
       "description": "Perform operations on arbitrarily large integers.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/Skyhigh173/bigint.svg",
+      "image": "https://extensions.turbowarp.org/images/Skyhigh173/bigint.svg",
       "by": [
         {
           "name": "Skyhigh173",
@@ -224,7 +224,7 @@
       "id": "utilities",
       "name": "Utilities",
       "description": "Various utility blocks.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/utilities.svg",
+      "image": "https://extensions.turbowarp.org/images/utilities.svg",
       "by": [
         {
           "name": "GarboMuffin",
@@ -237,7 +237,7 @@
       "id": "lilyVideo",
       "name": "Video Expanded",
       "description": "Expanded video sensing blocks.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/Lily/Video.svg",
+      "image": "https://extensions.turbowarp.org/images/Lily/Video.svg",
       "by": [
         {
           "name": "Lily",
@@ -250,7 +250,7 @@
       "id": "iframe",
       "name": "Iframe",
       "description": "Embed web pages in your projects.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/iframe.svg",
+      "image": "https://extensions.turbowarp.org/images/iframe.svg",
       "by": [
         {
           "name": "GarboMuffin",
@@ -263,7 +263,7 @@
       "id": "htmlEncode",
       "name": "HTML Encode",
       "description": "Encode and decode HTML entities.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/Clay/htmlEncode.svg",
+      "image": "https://extensions.turbowarp.org/images/Clay/htmlEncode.svg",
       "by": [
         {
           "name": "Clay",
@@ -276,7 +276,7 @@
       "id": "clippingBlending",
       "name": "Clipping & Blending",
       "description": "Advanced rendering effects.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/Xeltalliv/clippingblending.svg",
+      "image": "https://extensions.turbowarp.org/images/Xeltalliv/clippingblending.svg",
       "by": [
         {
           "name": "Xeltalliv",
@@ -289,7 +289,7 @@
       "id": "clipboard",
       "name": "Clipboard",
       "description": "Read and write to the system clipboard.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/clipboard.svg",
+      "image": "https://extensions.turbowarp.org/images/clipboard.svg",
       "by": [
         {
           "name": "GarboMuffin",
@@ -302,7 +302,7 @@
       "id": "penPlus",
       "name": "Pen+",
       "description": "Advanced pen rendering.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/obviousAlexC/penPlus.svg",
+      "image": "https://extensions.turbowarp.org/images/obviousAlexC/penPlus.svg",
       "by": [
         {
           "name": "obviousAlexC",
@@ -315,7 +315,7 @@
       "id": "penplusAlt",
       "name": "Pen+",
       "description": "Advanced pen rendering and shaders.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/penplus.svg",
+      "image": "https://extensions.turbowarp.org/images/penplus.svg",
       "by": [
         {
           "name": "obviousAlexC",
@@ -328,7 +328,7 @@
       "id": "simple3D",
       "name": "Simple 3D",
       "description": "Render simple 3D graphics.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/Xeltalliv/simple3D.svg",
+      "image": "https://extensions.turbowarp.org/images/Xeltalliv/simple3D.svg",
       "by": [
         {
           "name": "Xeltalliv",
@@ -341,7 +341,7 @@
       "id": "lilySkins",
       "name": "Skins",
       "description": "Change sprite appearances dynamically.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/Lily/Skins.svg",
+      "image": "https://extensions.turbowarp.org/images/Lily/Skins.svg",
       "by": [
         {
           "name": "Lily",
@@ -354,7 +354,7 @@
       "id": "sensingPlus",
       "name": "Sensing+",
       "description": "Expanded sensing capabilities.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/obviousAlexC/SensingPlus.svg",
+      "image": "https://extensions.turbowarp.org/images/obviousAlexC/SensingPlus.svg",
       "by": [
         {
           "name": "obviousAlexC",
@@ -367,7 +367,7 @@
       "id": "keySimulation",
       "name": "Key Simulation",
       "description": "Simulate key presses.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/CubesterYT/KeySimulation.svg",
+      "image": "https://extensions.turbowarp.org/images/CubesterYT/KeySimulation.svg",
       "by": [
         {
           "name": "CubesterYT",
@@ -380,7 +380,7 @@
       "id": "lilyClonesPlus",
       "name": "Clones+",
       "description": "Advanced clone management.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/Lily/ClonesPlus.svg",
+      "image": "https://extensions.turbowarp.org/images/Lily/ClonesPlus.svg",
       "by": [
         {
           "name": "Lily",
@@ -393,7 +393,7 @@
       "id": "lilyLooksPlus",
       "name": "Looks+",
       "description": "Advanced looks blocks.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/Lily/LooksPlus.svg",
+      "image": "https://extensions.turbowarp.org/images/Lily/LooksPlus.svg",
       "by": [
         {
           "name": "Lily",
@@ -406,7 +406,7 @@
       "id": "lilyMoreEvents",
       "name": "More Events",
       "description": "Additional event blocks.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/Lily/MoreEvents.svg",
+      "image": "https://extensions.turbowarp.org/images/Lily/MoreEvents.svg",
       "by": [
         {
           "name": "Lily",
@@ -419,7 +419,7 @@
       "id": "messagesPlus",
       "name": "Messages Plus",
       "description": "Expanded broadcast messaging features.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/SharkPool/Messages-Plus.svg",
+      "image": "https://extensions.turbowarp.org/images/SharkPool/Messages-Plus.svg",
       "by": [
         {
           "name": "SharkPool",
@@ -432,7 +432,7 @@
       "id": "lilyListTools",
       "name": "List Tools",
       "description": "Advanced list manipulation tools.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/Lily/ListTools.svg",
+      "image": "https://extensions.turbowarp.org/images/Lily/ListTools.svg",
       "by": [
         {
           "name": "Lily",
@@ -445,7 +445,7 @@
       "id": "mobileKeyboard",
       "name": "Mobile Keyboard",
       "description": "Control the mobile software keyboard.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/veggiecan/mobilekeyboard.svg",
+      "image": "https://extensions.turbowarp.org/images/veggiecan/mobilekeyboard.svg",
       "by": [
         {
           "name": "veggiecan",
@@ -458,7 +458,7 @@
       "id": "moreMotion",
       "name": "More Motion",
       "description": "Additional motion blocks.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/NexusKitten/moremotion.svg",
+      "image": "https://extensions.turbowarp.org/images/NexusKitten/moremotion.svg",
       "by": [
         {
           "name": "NexusKitten",
@@ -471,7 +471,7 @@
       "id": "windowControls",
       "name": "Window Controls",
       "description": "Control window properties.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/CubesterYT/WindowControls.svg",
+      "image": "https://extensions.turbowarp.org/images/CubesterYT/WindowControls.svg",
       "by": [
         {
           "name": "CubesterYT",
@@ -484,7 +484,7 @@
       "id": "browserFullscreen",
       "name": "Browser Fullscreen",
       "description": "Manage browser fullscreen state.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/veggiecan/browserfullscreen.svg",
+      "image": "https://extensions.turbowarp.org/images/veggiecan/browserfullscreen.svg",
       "by": [
         {
           "name": "veggiecan",
@@ -497,7 +497,7 @@
       "id": "resolution",
       "name": "Resolution",
       "description": "Manage screen and stage resolution.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/shreder95ua/resolution.svg",
+      "image": "https://extensions.turbowarp.org/images/shreder95ua/resolution.svg",
       "by": [
         {
           "name": "shreder95ua",
@@ -510,7 +510,7 @@
       "id": "closeControl",
       "name": "Close Control",
       "description": "Control application closing behavior.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/XmerOriginals/closecontrol.svg",
+      "image": "https://extensions.turbowarp.org/images/XmerOriginals/closecontrol.svg",
       "by": [
         {
           "name": "XmerOriginals",
@@ -523,7 +523,7 @@
       "id": "navigator",
       "name": "Navigator",
       "description": "Get browser and device information.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/navigator.svg",
+      "image": "https://extensions.turbowarp.org/images/navigator.svg",
       "by": [
         {
           "name": "GarboMuffin",
@@ -536,7 +536,7 @@
       "id": "battery",
       "name": "Battery Status",
       "description": "Get device battery information.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/battery.svg",
+      "image": "https://extensions.turbowarp.org/images/battery.svg",
       "by": [
         {
           "name": "GarboMuffin",
@@ -549,7 +549,7 @@
       "id": "vibration",
       "name": "Vibration",
       "description": "Trigger device vibration.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/PwLDev/vibration.svg",
+      "image": "https://extensions.turbowarp.org/images/PwLDev/vibration.svg",
       "by": [
         {
           "name": "PwLDev",
@@ -562,7 +562,7 @@
       "id": "customStyles",
       "name": "Custom Styles",
       "description": "Apply custom CSS styles.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/TheShovel/CustomStyles.svg",
+      "image": "https://extensions.turbowarp.org/images/TheShovel/CustomStyles.svg",
       "by": [
         {
           "name": "TheShovel",
@@ -575,7 +575,7 @@
       "id": "colorPicker",
       "name": "Color Picker",
       "description": "Pick colors from the screen.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/TheShovel/ColorPicker.svg",
+      "image": "https://extensions.turbowarp.org/images/TheShovel/ColorPicker.svg",
       "by": [
         {
           "name": "TheShovel",
@@ -588,7 +588,7 @@
       "id": "controlControls",
       "name": "Control Controls",
       "description": "Advanced flow control blocks.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/NexusKitten/controlcontrols.svg",
+      "image": "https://extensions.turbowarp.org/images/NexusKitten/controlcontrols.svg",
       "by": [
         {
           "name": "NexusKitten",
@@ -601,7 +601,7 @@
       "id": "notifications",
       "name": "Notifications",
       "description": "Show system notifications.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/mdwalters/notifications.svg",
+      "image": "https://extensions.turbowarp.org/images/mdwalters/notifications.svg",
       "by": [
         {
           "name": "mdwalters",
@@ -614,7 +614,7 @@
       "id": "deltatime",
       "name": "Delta Time",
       "description": "Get frame delta time.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/XeroName/Deltatime.svg",
+      "image": "https://extensions.turbowarp.org/images/XeroName/Deltatime.svg",
       "by": [
         {
           "name": "XeroName",
@@ -627,7 +627,7 @@
       "id": "ar",
       "name": "Augmented Reality",
       "description": "AR motion tracking.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/ar.svg",
+      "image": "https://extensions.turbowarp.org/images/ar.svg",
       "by": [
         {
           "name": "GarboMuffin",
@@ -640,7 +640,7 @@
       "id": "encoding",
       "name": "Encoding",
       "description": "Encode and decode strings.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/encoding.svg",
+      "image": "https://extensions.turbowarp.org/images/encoding.svg",
       "by": [
         {
           "name": "-SIPC-",
@@ -653,7 +653,7 @@
       "id": "tuneSharkV3",
       "name": "Tune Shark V3",
       "description": "Advanced audio and music blocks.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/SharkPool/Tune-Shark-V3.svg",
+      "image": "https://extensions.turbowarp.org/images/SharkPool/Tune-Shark-V3.svg",
       "by": [
         {
           "name": "SharkPool",
@@ -666,7 +666,7 @@
       "id": "lilySoundExpanded",
       "name": "Sound Expanded",
       "description": "Expanded sound controls.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/Lily/SoundExpanded.svg",
+      "image": "https://extensions.turbowarp.org/images/Lily/SoundExpanded.svg",
       "by": [
         {
           "name": "Lily",
@@ -679,7 +679,7 @@
       "id": "lilyTempVariables2",
       "name": "Temp Variables 2",
       "description": "Manage temporary variables.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/Lily/TempVariables2.svg",
+      "image": "https://extensions.turbowarp.org/images/Lily/TempVariables2.svg",
       "by": [
         {
           "name": "Lily",
@@ -692,7 +692,7 @@
       "id": "lilyMoreTimers",
       "name": "More Timers",
       "description": "Additional timer controls.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/Lily/MoreTimers.svg",
+      "image": "https://extensions.turbowarp.org/images/Lily/MoreTimers.svg",
       "by": [
         {
           "name": "Lily",
@@ -705,7 +705,7 @@
       "id": "clouddataPing",
       "name": "Cloud Data Ping",
       "description": "Ping cloud data servers.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/clouddata-ping.svg",
+      "image": "https://extensions.turbowarp.org/images/clouddata-ping.svg",
       "by": [
         {
           "name": "GarboMuffin",
@@ -718,7 +718,7 @@
       "id": "cloudlinkAlt",
       "name": "CloudLink",
       "description": "WebSocket networking.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/cloudlink.svg",
+      "image": "https://extensions.turbowarp.org/images/cloudlink.svg",
       "by": [
         {
           "name": "MikeDev101",
@@ -731,7 +731,7 @@
       "id": "trueFantomNetwork",
       "name": "Network",
       "description": "Advanced networking tools.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/true-fantom/network.svg",
+      "image": "https://extensions.turbowarp.org/images/true-fantom/network.svg",
       "by": [
         {
           "name": "true-fantom",
@@ -744,7 +744,7 @@
       "id": "trueFantomMath",
       "name": "Advanced Math",
       "description": "Advanced mathematical functions.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/true-fantom/math.svg",
+      "image": "https://extensions.turbowarp.org/images/true-fantom/math.svg",
       "by": [
         {
           "name": "true-fantom",
@@ -757,7 +757,7 @@
       "id": "trueFantomRegexp",
       "name": "Regular Expressions",
       "description": "RegEx pattern matching.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/true-fantom/regexp.svg",
+      "image": "https://extensions.turbowarp.org/images/true-fantom/regexp.svg",
       "by": [
         {
           "name": "true-fantom",
@@ -770,7 +770,7 @@
       "id": "trueFantomCouplers",
       "name": "Couplers",
       "description": "Data coupling blocks.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/true-fantom/couplers.svg",
+      "image": "https://extensions.turbowarp.org/images/true-fantom/couplers.svg",
       "by": [
         {
           "name": "true-fantom",
@@ -783,7 +783,7 @@
       "id": "geolocation",
       "name": "Geolocation",
       "description": "Get geographic location data.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/SamuelLouf/Geolocation.svg",
+      "image": "https://extensions.turbowarp.org/images/SamuelLouf/Geolocation.svg",
       "by": [
         {
           "name": "SamuelLouf",
@@ -796,7 +796,7 @@
       "id": "formatNumbers",
       "name": "Format Numbers",
       "description": "Format numbers with custom patterns.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/DogeisCut/FormatNumbers.svg",
+      "image": "https://extensions.turbowarp.org/images/DogeisCut/FormatNumbers.svg",
       "by": [
         {
           "name": "DogeisCut",
@@ -809,7 +809,7 @@
       "id": "lilyAllMenus",
       "name": "All Menus",
       "description": "Access all block menus.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/Lily/AllMenus.svg",
+      "image": "https://extensions.turbowarp.org/images/Lily/AllMenus.svg",
       "by": [
         {
           "name": "Lily",
@@ -822,7 +822,7 @@
       "id": "lilyHackedBlocks",
       "name": "Hacked Blocks",
       "description": "Special customized blocks.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/Lily/HackedBlocks.svg",
+      "image": "https://extensions.turbowarp.org/images/Lily/HackedBlocks.svg",
       "by": [
         {
           "name": "Lily",
@@ -835,7 +835,7 @@
       "id": "lilyCast",
       "name": "Cast",
       "description": "Type casting blocks.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/Lily/Cast.svg",
+      "image": "https://extensions.turbowarp.org/images/Lily/Cast.svg",
       "by": [
         {
           "name": "Lily",
@@ -848,7 +848,7 @@
       "id": "sipcTime",
       "name": "Time",
       "description": "Advanced time manipulation.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/-SIPC-/time.svg",
+      "image": "https://extensions.turbowarp.org/images/-SIPC-/time.svg",
       "by": [
         {
           "name": "-SIPC-",
@@ -861,7 +861,7 @@
       "id": "sipcConsoles",
       "name": "Consoles",
       "description": "Console logging utilities.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/-SIPC-/consoles.svg",
+      "image": "https://extensions.turbowarp.org/images/-SIPC-/consoles.svg",
       "by": [
         {
           "name": "-SIPC-",
@@ -874,7 +874,7 @@
       "id": "searchApi",
       "name": "Search API",
       "description": "Perform web searches from projects.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/ZXMushroom63/searchApi.svg",
+      "image": "https://extensions.turbowarp.org/images/ZXMushroom63/searchApi.svg",
       "by": [
         {
           "name": "ZXMushroom63",
@@ -887,7 +887,7 @@
       "id": "shovelUtils",
       "name": "Shovel Utils",
       "description": "General utility blocks by TheShovel.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/TheShovel/ShovelUtils.svg",
+      "image": "https://extensions.turbowarp.org/images/TheShovel/ShovelUtils.svg",
       "by": [
         {
           "name": "TheShovel",
@@ -900,7 +900,7 @@
       "id": "lilyAssets",
       "name": "Assets",
       "description": "Manage project assets programmatically.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/Lily/Assets.svg",
+      "image": "https://extensions.turbowarp.org/images/Lily/Assets.svg",
       "by": [
         {
           "name": "Lily",
@@ -913,7 +913,7 @@
       "id": "fontManager",
       "name": "Font Manager",
       "description": "Manage custom fonts.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/SharkPool/Font-Manager.svg",
+      "image": "https://extensions.turbowarp.org/images/SharkPool/Font-Manager.svg",
       "by": [
         {
           "name": "SharkPool",
@@ -926,7 +926,7 @@
       "id": "wakeLock",
       "name": "Wake Lock",
       "description": "Prevent screen from sleeping.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/DNin/wake-lock.svg",
+      "image": "https://extensions.turbowarp.org/images/DNin/wake-lock.svg",
       "by": [
         {
           "name": "DNin",
@@ -939,7 +939,7 @@
       "id": "json",
       "name": "JSON",
       "description": "Handle JSON strings and arrays.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/Skyhigh173/json.svg",
+      "image": "https://extensions.turbowarp.org/images/Skyhigh173/json.svg",
       "by": [
         {
           "name": "Skyhigh173",
@@ -952,7 +952,7 @@
       "id": "xml",
       "name": "XML",
       "description": "Parse and generate XML data.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/mbw/xml.svg",
+      "image": "https://extensions.turbowarp.org/images/mbw/xml.svg",
       "by": [
         {
           "name": "mbw",
@@ -965,7 +965,7 @@
       "id": "numericalEncoding2",
       "name": "Numerical Encoding",
       "description": "Encode text into numbers.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/numerical-encoding-2.svg",
+      "image": "https://extensions.turbowarp.org/images/numerical-encoding-2.svg",
       "by": [
         {
           "name": "GarboMuffin",
@@ -978,7 +978,7 @@
       "id": "csNumericalEncoding",
       "name": "Numerical Encoding",
       "description": "Alternate numerical encoding implementation.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/cs2627883/numericalencoding.svg",
+      "image": "https://extensions.turbowarp.org/images/cs2627883/numericalencoding.svg",
       "by": [
         {
           "name": "cs2627883",
@@ -991,7 +991,7 @@
       "id": "sharkpoolCamera",
       "name": "Camera",
       "description": "Advanced camera controls.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/SharkPool/Camera.svg",
+      "image": "https://extensions.turbowarp.org/images/SharkPool/Camera.svg",
       "by": [
         {
           "name": "SharkPool",
@@ -1004,7 +1004,7 @@
       "id": "cameraControls",
       "name": "Camera Controls",
       "description": "Control camera view and zoom.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/DT/cameracontrols.svg",
+      "image": "https://extensions.turbowarp.org/images/DT/cameracontrols.svg",
       "by": [
         {
           "name": "DT",
@@ -1017,7 +1017,7 @@
       "id": "canvasEffects",
       "name": "Canvas Effects",
       "description": "Apply visual effects to the canvas.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/TheShovel/CanvasEffects.svg",
+      "image": "https://extensions.turbowarp.org/images/TheShovel/CanvasEffects.svg",
       "by": [
         {
           "name": "TheShovel",
@@ -1030,7 +1030,7 @@
       "id": "colorChannels",
       "name": "Color Channels",
       "description": "Manipulate individual color channels.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/Longboost/color_channels.svg",
+      "image": "https://extensions.turbowarp.org/images/Longboost/color_channels.svg",
       "by": [
         {
           "name": "Longboost",
@@ -1043,7 +1043,7 @@
       "id": "zip",
       "name": "ZIP",
       "description": "Compress and decompress ZIP archives.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/CST1229/zip.svg",
+      "image": "https://extensions.turbowarp.org/images/CST1229/zip.svg",
       "by": [
         {
           "name": "CST1229",
@@ -1056,7 +1056,7 @@
       "id": "cstImages",
       "name": "Images",
       "description": "Manipulate images programmatically.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/CST1229/images.svg",
+      "image": "https://extensions.turbowarp.org/images/CST1229/images.svg",
       "by": [
         {
           "name": "CST1229",
@@ -1069,7 +1069,7 @@
       "id": "lzString",
       "name": "LZ-String Compression",
       "description": "Compress strings using LZ-string.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/TheShovel/LZ-String.svg",
+      "image": "https://extensions.turbowarp.org/images/TheShovel/LZ-String.svg",
       "by": [
         {
           "name": "TheShovel",
@@ -1082,7 +1082,7 @@
       "id": "rxFS2",
       "name": "rxFS2",
       "description": "File system operations.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/0832/rxFS2.svg",
+      "image": "https://extensions.turbowarp.org/images/0832/rxFS2.svg",
       "by": [
         {
           "name": "0832",
@@ -1095,7 +1095,7 @@
       "id": "sgrab",
       "name": "SGrab",
       "description": "Screen grabbing utilities.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/NexusKitten/sgrab.svg",
+      "image": "https://extensions.turbowarp.org/images/NexusKitten/sgrab.svg",
       "by": [
         {
           "name": "NexusKitten",
@@ -1108,7 +1108,7 @@
       "id": "graphics2d",
       "name": "Graphics 2D",
       "description": "2D graphics rendering tools.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/NOname-awa/graphics2d.svg",
+      "image": "https://extensions.turbowarp.org/images/NOname-awa/graphics2d.svg",
       "by": [
         {
           "name": "NOname-awa",
@@ -1121,7 +1121,7 @@
       "id": "moreComparisons",
       "name": "More Comparisons",
       "description": "Additional comparison operators.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/NOname-awa/more-comparisons.svg",
+      "image": "https://extensions.turbowarp.org/images/NOname-awa/more-comparisons.svg",
       "by": [
         {
           "name": "NOname-awa",
@@ -1134,7 +1134,7 @@
       "id": "tween",
       "name": "Tween",
       "description": "Smooth value transitions and animations.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/JeremyGamer13/tween.svg",
+      "image": "https://extensions.turbowarp.org/images/JeremyGamer13/tween.svg",
       "by": [
         {
           "name": "JeremyGamer13",
@@ -1147,7 +1147,7 @@
       "id": "rixxyx",
       "name": "Rixxyx",
       "description": "Custom utility extension.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/rixxyx.svg",
+      "image": "https://extensions.turbowarp.org/images/rixxyx.svg",
       "by": [
         {
           "name": "rixxyx",
@@ -1160,7 +1160,7 @@
       "id": "lilyLmsutils",
       "name": "LMS Utils",
       "description": "Learning management utilities.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/Lily/lmsutils.svg",
+      "image": "https://extensions.turbowarp.org/images/Lily/lmsutils.svg",
       "by": [
         {
           "name": "Lily",
@@ -1173,7 +1173,7 @@
       "id": "dataAnalysis",
       "name": "Data Analysis",
       "description": "Analyze data sets.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/qxsck/data-analysis.svg",
+      "image": "https://extensions.turbowarp.org/images/qxsck/data-analysis.svg",
       "by": [
         {
           "name": "qxsck",
@@ -1186,7 +1186,7 @@
       "id": "varAndList",
       "name": "Variables & Lists",
       "description": "Advanced variable and list management.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/qxsck/var-and-list.svg",
+      "image": "https://extensions.turbowarp.org/images/qxsck/var-and-list.svg",
       "by": [
         {
           "name": "qxsck",
@@ -1199,7 +1199,7 @@
       "id": "dictionaries",
       "name": "Dictionaries",
       "description": "Store data in key-value dictionaries.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/vercte/dictionaries.svg",
+      "image": "https://extensions.turbowarp.org/images/vercte/dictionaries.svg",
       "by": [
         {
           "name": "vercte",
@@ -1212,7 +1212,7 @@
       "id": "godslayerakpHttp",
       "name": "HTTP Client",
       "description": "Make HTTP requests.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/godslayerakp/http.svg",
+      "image": "https://extensions.turbowarp.org/images/godslayerakp/http.svg",
       "by": [
         {
           "name": "godslayerakp",
@@ -1225,7 +1225,7 @@
       "id": "godslayerakpWs",
       "name": "WebSocket",
       "description": "WebSocket communication client.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/godslayerakp/ws.svg",
+      "image": "https://extensions.turbowarp.org/images/godslayerakp/ws.svg",
       "by": [
         {
           "name": "godslayerakp",
@@ -1238,7 +1238,7 @@
       "id": "cubesterWebhooks",
       "name": "Webhooks",
       "description": "Send webhook requests.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/CubesterYT/Webhooks.svg",
+      "image": "https://extensions.turbowarp.org/images/CubesterYT/Webhooks.svg",
       "by": [
         {
           "name": "CubesterYT",
@@ -1251,7 +1251,7 @@
       "id": "lilyCommentBlocks",
       "name": "Comment Blocks",
       "description": "Blocks for code comments.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/Lily/CommentBlocks.svg",
+      "image": "https://extensions.turbowarp.org/images/Lily/CommentBlocks.svg",
       "by": [
         {
           "name": "Lily",
@@ -1264,7 +1264,7 @@
       "id": "longmanDictionary",
       "name": "Longman Dictionary",
       "description": "Dictionary lookup tools.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/veggiecan/LongmanDictionary.svg",
+      "image": "https://extensions.turbowarp.org/images/veggiecan/LongmanDictionary.svg",
       "by": [
         {
           "name": "veggiecan",
@@ -1277,7 +1277,7 @@
       "id": "nfcwarp",
       "name": "NFC Warp",
       "description": "NFC device reading utilities.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/Alestore/nfcwarp.svg",
+      "image": "https://extensions.turbowarp.org/images/Alestore/nfcwarp.svg",
       "by": [
         {
           "name": "Alestore",
@@ -1290,7 +1290,7 @@
       "id": "dectalk",
       "name": "DECtalk",
       "description": "Speech synthesizer blocks.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/NishiOwO/dectalk.svg",
+      "image": "https://extensions.turbowarp.org/images/NishiOwO/dectalk.svg",
       "by": [
         {
           "name": "NishiOwO",
@@ -1303,7 +1303,7 @@
       "id": "steamworks",
       "name": "Steamworks",
       "description": "Integrate with Steam API.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/steamworks.svg",
+      "image": "https://extensions.turbowarp.org/images/steamworks.svg",
       "by": [
         {
           "name": "GarboMuffin",
@@ -1316,7 +1316,7 @@
       "id": "itchio",
       "name": "itch.io",
       "description": "Integrate with itch.io API.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/itchio.svg",
+      "image": "https://extensions.turbowarp.org/images/itchio.svg",
       "by": [
         {
           "name": "GarboMuffin",
@@ -1329,7 +1329,7 @@
       "id": "gamejolt",
       "name": "Game Jolt",
       "description": "Integrate with Game Jolt API.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/gamejolt.svg",
+      "image": "https://extensions.turbowarp.org/images/gamejolt.svg",
       "by": [
         {
           "name": "GarboMuffin",
@@ -1342,7 +1342,7 @@
       "id": "newgroundsIO",
       "name": "Newgrounds IO",
       "description": "Integrate with Newgrounds API.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/obviousAlexC/newgroundsIO.svg",
+      "image": "https://extensions.turbowarp.org/images/obviousAlexC/newgroundsIO.svg",
       "by": [
         {
           "name": "obviousAlexC",
@@ -1355,7 +1355,7 @@
       "id": "wikipedia",
       "name": "Wikipedia",
       "description": "Fetch articles and information from Wikipedia.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/SamuelLouf/Wikipedia.svg",
+      "image": "https://extensions.turbowarp.org/images/SamuelLouf/Wikipedia.svg",
       "by": [
         {
           "name": "SamuelLouf",
@@ -1368,7 +1368,7 @@
       "id": "mcUtils",
       "name": "McUtils",
       "description": "Minecraft utility blocks.",
-      "image": "https://raw.githubusercontent.com/TurboWarp/extensions/master/images/Lily/McUtils.svg",
+      "image": "https://extensions.turbowarp.org/images/Lily/McUtils.svg",
       "by": [
         {
           "name": "Lily",
