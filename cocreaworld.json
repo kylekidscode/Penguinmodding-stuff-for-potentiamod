@@ -1,0 +1,486 @@
+{
+  "information": {
+    "name": "Cocrea World",
+    "tag": "ccw",
+    "source": "https://m.ccw.site/",
+    "color": "#1C1B25",
+    "icon": "https://potentiamod.github.io/extensions/img/icons/ccw.png"
+  },
+  "extensions": [
+    {
+      "slug": "user_projects_assets/516299f1859d44315bb47f2209dea7c4",
+      "id": "TipsC",
+      "name": "Tips for -contact-",
+      "description": "注释",
+      "image": "works-covers/10d31231-6ba9-4974-801c-fb0a131a9df3.png",
+	  "by": [{"name": "-contact-"}]
+    },
+    {
+      "slug": "user_projects_assets/d0410ff7bcf3d8d15996c94a55084031",
+      "id": "advancedAudioExtension",
+      "name": "高级音乐播放",
+      "description": "和懒加载有点像？",
+      "image": "works-covers/0dd21e1b-b94f-4477-a5b0-bd1379149f81.png",
+	  "by": [{"name": "Toy"}]
+    },
+    {
+      "slug": "user_projects_assets/a719e61eaf6d4faa6de10e8dbc47357f",
+      "id": "ASCII2.0",
+      "name": "ASCII加密解密",
+      "description": "用ASCII编码加密解密",
+      "image": "works-covers/4bd5894e-ebc0-466e-b952-23e9fb1678b3.jpg",
+	  "by": [{"name": "Tynthrax【TNT_G】"}]
+    },
+    {
+      "slug": "user_projects_assets/b04407aaf31bd966fc2628a9e5f62b5e",
+      "id": "wy",
+      "name": "混淆器",
+      "description": "啊啊啊，我要气死了，现在抄代码的这么多，没错，说的就是你，还不快点看看，给你的拓展源码加密！！！！！",
+      "image": "works-covers/d47b43a0-07d7-4b99-92ec-fe4b1be0f442.png",
+	  "by": [{"name": "Tynthrax【TNT_G】"}]
+    },
+    {
+      "slug": "user_projects_assets/f8b1a1f74f49f38b36569795222f27cb",
+      "id": "someBlo",
+      "name": "miophhh HOOOO",
+      "description": "好东西",
+      "image": "works-covers/124eca51-6e66-4430-8ddd-b462c6a7cf15.png",
+	  "by": [{"name": "PPPoE?"}]
+    },
+    {
+      "slug": "user_projects_assets/82631c6a5b092e556c504a4ec4a6911f",
+      "id": "hhhhhhhhhhhhhhhhhhh",
+      "name": "2333333安全卫士",
+      "description": "安全",
+      "image": "works-covers/ccfa310e-ba6d-4d3c-bb39-1a8f511ff174.png",
+	  "by": [{"name": "Mike"}]
+    },
+    {
+      "slug": "user_projects_assets/4b843f12bf46ccf6397bfa621da09c95",
+      "id": "IOpTYREwchongchongzhizhizhizhizhizhi",
+      "name": "杂项",
+      "description": "杂项",
+      "image": "works-covers/9939fbe1-ccfa-4643-9fca-cbe13ef6a769.png",
+	  "by": [{"name": "واهأو"}]
+    },
+    {
+      "slug": "user_projects_assets/da2f6de9dab1b6a8796493893aaab008",
+      "id": "lmsHackedBlocks",
+      "name": "隐藏的积木",
+      "description": "turbowarp搬运",
+      "image": "works-covers/d5ab37d7-e0ea-4b8c-bcc3-4c860fb893e0.png",
+	  "by": [{"name": "创作者_246341217"}]
+    },
+    {
+      "slug": "user_projects_assets/b48e046cb1833bef208b068dfd5971a7",
+      "id": "timeCalcPro",
+      "name": "时间计算Pro",
+      "description": "更多计算时间的积木",
+      "image": "works-covers/74a894ae-00a9-4759-8b00-03977f29717f.png",
+	  "by": [{"name": "草莓派的创作者"}]
+    },
+    {
+      "slug": "user_projects_assets/9653a7e6cd9a3337674ee4a4a93d534f",
+      "id": "nn",
+      "name": "NN",
+      "description": "神经网络",
+      "image": "works-covers/e5bfa879-8583-410b-bddb-13b3fdb16f13.png",
+	  "by": [{"name": "官方小傲娇"}]
+    },
+    {
+      "slug": "user_projects_assets/4f7c66e8f2e7dfd91f1e674b64b658da",
+      "id": "hideInfo",
+      "name": "字符串的隐藏信息",
+      "description": "设置与获取字符串的隐藏信息",
+      "image": "works-covers/6e898113-d028-4f87-b1f8-3b1ec0b7cbb0.png"
+	  },
+    {
+      "slug": "user_projects_assets/9104d7f36810503857700dba6a7bba72",
+      "id": "wl",
+      "name": "wlwlwl",
+      "description": "网络",
+      "image": "works-covers/45c5eaf6-7c8b-4395-bedb-70e0c04c1447.png",
+	  "by": [{"name": "༺✧ཌༀཉི溯光༃ༀད✧༻"}]
+    },
+    {
+      "slug": "user_projects_assets/5f55f9c7f6390fef760bf1469be5eebf",
+      "id": "tc",
+      "name": "弹窗",
+      "description": "弹窗",
+      "image": "works-covers/2d13770d-37d7-4ca6-b059-804d50dcc146.png",
+	  "by": [{"name": "༺✧ཌༀཉི溯光༃ༀད✧༻"}]
+    },
+    {
+      "slug": "user_projects_assets/40a10d7fd06d2bda7432d74a6271a062",
+      "id": "furryrtesteval",
+      "name": "能过审的 eval",
+      "description": "干碎扩展集市大部分eval扩展了",
+      "image": "works-covers/41cc3de5-d945-4e0d-a271-4cf703346060.png",
+	  "by": [{"name": "用户已注销"}]
+    },
+    {
+      "slug": "user_projects_assets/3ba5331150375d577ebebb617f22b128",
+      "id": "12341235",
+      "name": "微笑的浏览器",
+      "description": "浏览器",
+      "image": "works-covers/c0a2ffc7-f69a-4263-be43-556bebe6d4ee.png"
+    },
+    {
+      "slug": "user_projects_assets/09a286426f57d92d5f7a4cb512478318",
+      "id": "FalseTrue",
+      "name": "假的真",
+      "description": "假的真",
+      "image": "works-covers/0915b023-7935-4752-8400-1ad29f92033a.png"
+    },
+    {
+      "slug": "user_projects_assets/5da115b1bfa161cad8f2529f40f2ec55",
+      "id": "cappuLambda",
+      "name": "Lambda 发布版",
+      "description": "Lambda yes, Procedure no!",
+      "image": "works-covers/e05d7ba7-c4b3-4f5a-bbf5-b2a51cd2559a.png",
+	  "by": [{"name": "Cappu"}]
+    },
+    {
+      "slug": "user_projects_assets/a35f04f719e435010bb6e842817d73e4",
+      "id": "AZblocksie",
+      "name": "simple T/F 简单真假",
+      "description": "可以简单的调用真或者假，而不是自制永远为真/假的条件块",
+      "image": "works-covers/8ea40a9a-0fe3-43a1-9e7d-a9e14a290eee.png",
+	  "by": [{"name": "阿Z哦"}]
+    },
+    {
+      "slug": "user_projects_assets/6568a4fb332fa1590238a9d1d54dc49d",
+      "id": "say",
+      "name": "输入字符",
+      "description": "无",
+      "image": "works-covers/5e185ce8-379c-43a6-9552-d3457501ce4b.png",
+	  "by": [{"name": "创作者_280044633"}]
+    },
+    {
+      "slug": "user_projects_assets/4ff697823bea92111b2b12519dc7977b",
+      "id": "rxfs",
+      "name": "rxFS",
+      "description": "轻松地构建一个文件系统，实现管理，存储，访问数据功能。由0832授权重写的Gandi版本。",
+      "image": "works-covers/fa1a2514-1297-45f7-8aec-0012f6a39c0c.png",
+	  "by": [{"name": "官方小傲娇"}]
+    },
+	{
+      "slug": "user_projects_assets/652e5a8196fa1e6673909bc64cacb2b7",
+      "id": "wydyjxczh",
+      "name": "网页的一些操作",
+      "description": "第一次写扩展，这个就是连接网页用的，有点没用啦",
+      "image": "works-covers/41994a79-9aaf-4f9b-a5dc-e6fa7734c0e8.png",
+	  "by": [{"name": "一个叫Wjh的蒟蒻♦"}]
+    },
+    {
+      "slug": "user_projects_assets/364cb434b05870a24f391210410a5bad",
+      "id": "0832rxfs",
+      "name": "0832-RxFs",
+      "description": "搬运0832，非自制，原链接",
+      "image": "works-covers/001af002-7226-4164-86a9-110bc9fcfb1a.png",
+	  "by": [{"name": "zhiyu"}]
+    },
+    {
+      "slug": "user_projects_assets/a59e035c1169ab80155bed5f20921ca2",
+      "id": "trueandfalse",
+      "name": "真与假（整活）",
+      "description": "真与假（整活）",
+      "image": "works-covers/eae1e38d-4ff6-4460-810f-d03b074579f9.png",
+	  "by": [{"name": "淡蓝色"}]
+    },
+    {
+      "slug": "user_projects_assets/fad48e0863bf72cb05a24534e1d73aa9",
+      "id": "webPageSourceViewer",
+      "name": "网页代码获取",
+      "description": "爬虫，获取网页源代码",
+      "image": "works-covers/a68cb737-737e-4fff-8808-3fc9c346a460.png",
+	  "by": [{"name": "拦屏"}]
+    },
+    {
+      "slug": "user_projects_assets/e0b181952745fe989f3e8e95b452eb4a",
+      "id": "formatjson",
+      "name": "JSON格式化",
+      "description": "将JSON格式化",
+      "image": "works-covers/8efe5172-02df-4a88-a3c5-00c1c028c8af.png"
+    },
+    {
+      "slug": "user_projects_assets/aa30066943202a43421b0992ac01ba47",
+      "id": "StarrySimpleEncryption",
+      "name": "简单加密",
+      "description": "使用指定密钥加密/解密任意文本",
+      "image": "works-covers/d1dc2020-2994-4a6c-a19b-45a86a69f6f3.png",
+	  "by": [{"name": "Starry_cbz"}]
+    },
+    {
+      "slug": "user_projects_assets/559f7c37201474b4596fad07d570327f",
+      "id": "1001",
+      "name": "jjjjjjjjjjjjjjjjjjjj",
+      "description": "会给你一个扩展",
+      "image": "works-covers/6eb7a57a-b43b-4786-b59c-02966d952131.png",
+	  "by": [{"name": "PPPoE?"}]
+    },
+    {
+      "slug": "user_projects_assets/89b1a45b9af5287b14ba7cfe29113720",
+      "id": "IOUTYREwchongzhi",
+      "name": "吴辰宇的杂项（重置版）",
+      "description": "杂项",
+      "image": "works-covers/53c2799b-455d-4470-9af7-1744d7a5de70.png",
+	  "by": [{"name": "واهأو"}]
+    },
+    {
+      "slug": "user_projects_assets/38adaf1581d31061ca6680f083b762ed",
+      "id": "openMikuLink",
+      "name": "Miku [初音] （ #39D59F版 ）",
+      "description": "Open Miku Link ！",
+      "image": "works-covers/50973288-24ef-4017-b0c4-44541deac7ad.PNG",
+	  "by": [{"name": "Lumi"}]
+    },
+    {
+      "slug": "user_projects_assets/f369674852332b29d01d2a90e630c8d8",
+      "id": "hashGenerator",
+      "name": "自动生成哈希值",
+      "description": "可以自动生成哈希值，帮助用户包含隐私",
+      "image": "works-covers/5d72f9d1-31ad-4d23-8c11-9c5444a9c81e.png",
+	  "by": [{"name": "小鹅鹅（張）"}]
+    },
+    {
+      "slug": "user_projects_assets/ebaf69d760c962ead3618708b8e4f2e9",
+      "id": "replaceCanvasWithIframe",
+      "name": "iframe",
+      "description": "在scratch使用iframe",
+      "image": "works-covers/dc4e5abc-fc08-4b6a-8b16-d0d0e53a34ba.jpg",
+	  "by": [{"name": "Displaybook"}]
+    },
+    {
+      "slug": "user_projects_assets/8977a8d02ed4861b92c68d6eb119c95b",
+      "id": "xttz",
+      "name": "科技创新的通知",
+      "description": "以系统默认的主题向设备发送通知",
+      "image": "works-covers/4ade6cf2-1573-4f1e-8729-1c5d5fa77bdb.png",
+	  "by": [{"name": "CCWMORAN"}]
+    },
+    {
+      "slug": "user_projects_assets/c22fafbcb21fdc03c2021ab64b22974c",
+      "id": "compiler",
+      "name": "编译模式",
+      "description": "打开、关闭编译模式",
+      "image": "works-covers/548b9541-cf2f-4ad9-8e78-86635da57bc7.png"
+    },
+    {
+      "slug": "user_projects_assets/f18c82d69387fedd8815e196806310ff",
+      "id": "SPASfontManager",
+      "name": "字体管理",
+      "description": "管理你的字体",
+      "image": "works-covers/6d7ed7c9-3456-434a-a82c-4a0044008242.png",
+	  "by": [{"name": "Silence喵"}]
+    },
+    {
+      "slug": "user_projects_assets/bc81af5ee2b96ff1adfa81ff48ad25d5",
+      "id": "costumeExtension",
+      "name": "家人排序",
+      "description": "我是谁？你是谁？你第几？我第几，求家里共有多少人",
+      "image": "works-covers/e77331a6-7fa4-44cb-b282-b1878b08d424.png",
+	  "by": [{"name": "垒之叶"}]
+    },
+    {
+      "slug": "user_projects_assets/1874ba471e890ee2436ceacf60007a00",
+      "id": "browserAndScreenInfo",
+      "name": "获取浏览器坐标",
+      "description": "获取浏览器相对屏幕左上角的坐标",
+      "image": "works-covers/74f11a8a-3d1f-4417-bd9e-23bae94f8604.png",
+	  "by": [{"name": "章"}]
+    },
+    {
+      "slug": "user_projects_assets/d7353c46da23a4400350fc718803170c",
+      "id": "fh",
+      "name": "fh",
+      "description": ".......",
+      "image": "works-covers/1d3937b3-5697-4a7a-96be-444eeb173e11.png",
+	  "by": [{"name": "Feyiya"}]
+    },
+    {
+      "slug": "user_projects_assets/258f023106640af4977f98b7d3575b6c",
+      "id": "enhancedalerts",
+      "name": "更好的弹窗",
+      "description": "无",
+      "image": "works-covers/10642cc1-fd0f-4a60-8444-4fe0e4196474.png",
+	  "by": [{"name": "爱编程的坤南"}]
+    },
+    {
+      "slug": "user_projects_assets/d89635b28c7beb98f1fadabbfa346ebc",
+      "id": "Customstyles",
+      "name": "自定义样式",
+      "description": "设置变量颜色、坐标等和其他样式",
+      "image": "works-covers/e6cad46c-f92d-4545-b1d6-b12714121983.png",
+	  "by": [{"name": "蜗牛工作室"}]
+    },
+    {
+      "slug": "user_projects_assets/1ae3a687c6b0825660d327ecb2d78f1c",
+      "id": "hidebloks",
+      "name": "隐藏积木块",
+      "description": "隐藏的积木块，兼容scratch、turbowarp",
+      "image": "works-covers/913cc5fe-a524-4f06-93da-0b7f4e748c80.png",
+	  "by": [{"name": "蜗牛工作室"}]
+    },
+	{
+      "slug": "user_projects_assets/cecf778a436a677ba931d27751bf4ddb.js",
+      "id": "3dExtension",
+      "name": "3d",
+      "description": "ai写的，似乎没什么用",
+      "image": "works-covers/750105b6-5213-4eba-be39-d3f68b21fdea.png",
+	  "by": [{"name": "Gossamer-丝"}]
+    },
+    {
+      "slug": "user_projects_assets/f6f32824ee3b413db3092c0a676c9214.js",
+      "id": "12uihehufhsugjfgsuihf",
+      "name": "Three Pro",
+      "description": "更简洁的3D计算！",
+      "image": "works-covers/d3bf7a00-0f74-4432-b05f-014ebd943268.png",
+	  "by": [{"name": "蜗牛工作室"}]
+    },
+    {
+      "slug": "user_projects_assets/c5dceb1bdafeceae412a68a22d9ad57b.js",
+      "id": "deepseekchat",
+      "name": "DeepSeek对话",
+      "description": "需要自行申请API密钥",
+      "image": "works-covers/a5d7cb1e-423d-4d29-81ec-276fb043c3fd.png",
+	  "by": [{"name": "爱编程的坤南"}]
+    },
+    {
+      "slug": "user_projects_assets/645580f09ca1bdcabeb51cfdd8aba7a9.js",
+      "id": "kfwjxz",
+      "name": "高端下载拓展",
+      "description": "自持任意格式，不要传播病毒！",
+      "image": "works-covers/f702db3e-b104-465c-8a86-b2cbacace8e2.png",
+	  "by": [{"name": "cdy"}]
+    },
+    {
+      "slug": "user_projects_assets/b5db56c515f14d6c3e7d1bc677498ab4.js",
+      "id": "cfinsp",
+      "name": "CFinsp",
+      "description": "为作品内置小破挂",
+      "image": "works-covers/29bdb9da-6291-4dfb-b61d-01625b831895.png",
+	  "by": [{"name": "往昔余庆"}]
+    },
+    {
+      "slug": "user_projects_assets/3ae570a81ae8d2e7bd7aafb9a395611b.js",
+      "id": "rxp",
+      "name": "爬虫",
+      "description": "爬虫",
+      "image": "works-covers/27130516-95cc-49d3-bce9-36bb94a71d1a.png",
+	  "by": [{"name": "瑞轩"}]
+    },
+    {
+      "slug": "user_projects_assets/9d7fafbc4533d81304d8c18172e7c0ac.js",
+      "id": "163music",
+      "name": "网易云音乐",
+      "description": "播放来自网易云音乐的音乐（若无法使用可以播放本地或其他URL链接的音乐）",
+      "image": "works-covers/81255f01-6a26-498a-8d07-8aeb2c7164b1.png",
+	  "by": [{"name": "浅_酱_"}]
+    },
+    {
+      "slug": "user_projects_assets/955022d848f112d5072ba1e364a31bda.js",
+      "id": "locationExtension",
+      "name": "获取地址",
+      "description": "获取用户的地址（经纬度）",
+      "image": "works-covers/3d25ff6a-68aa-4069-8311-5ac183638fdd.png",
+	  "by": [{"name": "智溯CS"}]
+    },
+    {
+      "slug": "user_projects_assets/ec151b3c7399d45795a1b156938ae500.js",
+      "id": "rxsj",
+      "name": "随机生成地形",
+      "description": "随机生成地形",
+      "image": "works-covers/96fa69c3-8435-4975-a5d0-41102c69610d.png",
+	  "by": [{"name": "瑞轩"}]
+    },
+    {
+      "slug": "user_projects_assets/89a7dd441786a0e1f2d266b938d234da.js",
+      "id": "yizhxigo",
+      "name": "游戏机模拟器",
+      "description": "改编自酷可mc 但可以直接使用",
+      "image": "works-covers/31596dea-3c55-420f-a2d1-879932e69058.png",
+	  "by": [{"name": "一只修勾"}]
+    },
+    {
+      "slug": "user_projects_assets/aa483efc4f800f63bd5ff52b5025d6ad.js",
+      "id": "addImage1",
+      "name": "动态资源，但是第三方图片.改",
+      "description": "动态资源",
+      "image": "works-covers/288fd92d-12a3-47cb-a260-b2d6b56e5ec9.png",
+	  "by": [{"name": "飞刀小李"}]
+    },
+    {
+      "slug": "user_projects_assets/59778962cda1aa0dc40262dad19721b1.js",
+      "id": "bilibiliAPIaffiliateGetcoverURL",
+      "name": "获取？？？",
+      "description": "又是用AI乱做的一个拓展，没有任何实际用处，最好还是别加载了",
+      "image": "works-covers/0f4b7a56-04e9-4989-8aeb-1412980a33a9.png",
+	  "by": [{"name": "这个名字花了我几分钟_248902673"}]
+    },
+    {
+      "slug": "user_projects_assets/ad364a23089332a6ffed2fa9c651fadf.js",
+      "id": "passtext",
+      "name": "加密文本-支持中文",
+      "description": "可以加密解密文本",
+      "image": "works-covers/7c4ca196-2548-4af6-8b0f-9482df32649b.jpg",
+	  "by": [{"name": "Donvie"}]
+    },
+    {
+      "slug": "user_projects_assets/80d802b6c06fc53c05cf63e61a137f71.js",
+      "id": "dl0",
+      "name": "dl0",
+      "description": "更优雅的数据字面量",
+      "image": "works-covers/9847c927-1b84-4f44-a305-71a62ae048a8.png",
+	  "by": [{"name": "往昔余庆"}]
+    },
+    {
+      "slug": "user_projects_assets/66e5ef32da08b68ac29ad754292ada4c.js",
+      "id": "PoweredByNCJM",
+      "name": "中文加密",
+      "description": "中文加密",
+      "image": "works-covers/b831ad64-dbe0-4997-8f3c-0af7bcb354eb.png",
+	  "by": [{"name": "两年半"}]
+    },
+    {
+      "slug": "user_projects_assets/d8b2da1700084044c8e68c585fee9da6.js",
+      "id": "fetchExtension",
+      "name": "DeepSeekAPI对话",
+      "description": "DeepSeekAPI对话",
+      "image": "works-covers/5f99eeee-6a00-4754-b705-21342b3579e5.png",
+	  "by": [{"name": "两年半"}]
+    },
+    {
+      "slug": "user_projects_assets/3a6e647720d57fd6b73cc9fdd4f72c78.js",
+      "id": "filesystem",
+      "name": "rxFS-Pro",
+      "description": "rxFS-Pro",
+      "image": "works-covers/deeeca39-488d-4910-b7b4-2e63d69783d0.png",
+	  "by": [{"name": "两年半"}]
+    },
+    {
+      "slug": "user_projects_assets/c1135fed2ab4a6b34c0dcfb9cc10ec69.js",
+      "id": "achievements",
+      "name": "更快捷的成就系统",
+      "description": "更快捷的成就系统，可以因为什么原因就移除位获得的成就来无法获得",
+      "image": "works-covers/970b3a6a-bc07-4884-9e2b-57cb1eafd20c.png",
+	  "by": [{"name": "两年半"}]
+    },
+    {
+      "slug": "user_projects_assets/d6e667a9792eb47aab994866c21fdc89.js",
+      "id": "zvzTest1",
+      "name": "测试",
+      "description": "确认可行后另行发布扩展，请勿导入该扩展",
+      "image": "works-covers/91d25406-61fd-4d05-938f-cf0623991c4d.png",
+	  "by": [{"name": "往昔余庆"}]
+    },
+    {
+      "slug": "user_projects_assets/d59bcf93899cc64e12ec59e7cc59407c.js",
+      "id": "ccwshop",
+      "name": "商品管理扩展",
+      "description": "商品管理扩展",
+      "image": "works-covers/448f95b7-9ee6-4721-8d2d-1eef921aa901.png",
+	  "by": [{"name": "两年半"}]
+    }
+  ]
+}
