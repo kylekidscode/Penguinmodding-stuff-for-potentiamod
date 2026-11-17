@@ -10,7 +10,7 @@
     {
       "slug": "Comments",
       "id": "comments",
-      "name": "Comments",
+      "name": "comments",
       "description": "Organize and label your code.",
       "nameTranslations": {
         "es-419": "Comentarios",
