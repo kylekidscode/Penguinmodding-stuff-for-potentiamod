@@ -1,3 +1,16 @@
+//example for extensions please remove the //
+    //},
+    //{
+        //name: 'Custom Extension,
+        //extensionId: 'https://sharkpools-extensions.vercel.app/extension-code/Particle-Engine.js',
+        //iconURL: Icon,
+        //tags: ['your tag'],
+        //description: 'your extension thumbnail',
+        //extDeveloper: 'you',
+        //featured: true
+
+
+
 {
   "information": {
     "name": "dde's Extension Gallery",
