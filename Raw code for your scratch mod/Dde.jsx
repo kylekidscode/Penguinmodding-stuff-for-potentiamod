@@ -10,7 +10,7 @@
         //featured: true
 
 
-
+const menuItems = [
 {
   "information": {
     "name": "dde's Extension Gallery",
