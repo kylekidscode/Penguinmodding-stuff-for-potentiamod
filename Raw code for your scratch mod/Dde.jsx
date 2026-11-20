@@ -1,0 +1,92 @@
+import microbitIconURL from './microbit/microbit.png';
+import microbitInsetIconURL from './microbit/microbit-small.svg';
+import microbitConnectionIconURL from './microbit/microbit-illustration.svg';
+import microbitConnectionSmallIconURL from './microbit/microbit-small.svg';
+
+
+
+{
+  "information": {
+    "name": "dde's Extension Gallery",
+    "tag": "dde"
+  },
+  "extensions": [
+    {
+      "slug": "code/spriteController",
+      "id": "spriteController",
+      "name": "Sprite Controller",
+      "description": "Control or send events to sprites.",
+      "image": "thumbnail/spriteController.svg"
+    },
+    {
+      "slug": "code/sweetAlert2",
+      "id": "sweetAlert2",
+      "name": "Sweet Alerts",
+      "description": "Display customizable alerts and popups.",
+      "image": "thumbnail/sweetAlert2.svg"
+    },
+    {
+      "slug": "code/stringMutilation",
+      "id": "stringMutilation",
+      "name": "String Mutilation",
+      "description": "Modify a string in various ways.",
+      "image": "thumbnail/stringMutilation.png"
+    },
+    {
+      "slug": "code/measurementFormat",
+      "id": "measurementFormat",
+      "name": "Measurement Format",
+      "description": "Convert and format units.",
+      "image": "thumbnail/measurementFormat.svg"
+    },
+    {
+      "slug": "code/speechSynthesis",
+      "id": "speechSynthesis",
+      "name": "Speech Synthesis",
+      "description": "Play and customize TTS audio.",
+      "image": "thumbnail/speechSynthesis.svg"
+    },
+    {
+      "slug": "code/nasaMediaSearch",
+      "id": "nasaMediaSearch",
+      "name": "Nasa Media Search",
+      "description": "Search for images on Nasa's public database.",
+      "image": "thumbnail/nasaMediaSearch.svg"
+    },
+    {
+      "slug": "code/potatoExtension",
+      "id": "potatoExtension",
+      "name": "Potato Extension",
+      "description": "yummy potatoes 🥔",
+      "image": "thumbnail/potatoExtension.svg"
+    },
+    {
+      "slug": "code/poopExtension",
+      "id": "poopExtension",
+      "name": "Poop Extension",
+      "description": "The best poop ever!",
+      "image": "thumbnail/poopExtension.svg"
+    },
+    {
+      "slug": "code/subwaySurfers",
+      "id": "subwaySurfers",
+      "name": "Subway Surfers",
+      "description": "Watch Subway Surfers while you're coding. Multitask!",
+      "image": "thumbnail/subwaySurfers.png"
+    },
+    {
+      "slug": "code/posenet2scratch",
+      "id": "posenet2scratch",
+      "name": "Posenet2Scratch",
+      "description": "Detect human poses fast using a webcam.",
+      "image": "thumbnail/posenet2scratch.png"
+    },
+    {
+      "slug": "code/facemesh2scratch",
+      "id": "facemesh2scratch",
+      "name": "Facemesh2Scratch",
+      "description": "Get human faces as meshes using a webcam.",
+      "image": "thumbnail/facemesh2scratch.png"
+    }
+  ]
+}
