@@ -19,7 +19,7 @@ const menuItems = [
   "extensions": [
     {
       "slug": "code/spriteController",
-      "id": "spriteController",
+      "id": "https://dde-ext-gallery.vercel.app/extensions/code/spriteController.js",
       "name": "Sprite Controller",
       "description": "Control or send events to sprites.",
       "image": "thumbnail/spriteController.svg"
