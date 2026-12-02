@@ -1,0 +1,491 @@
+{
+  "information": {
+    "name": "TurboWarp Plus",
+    "tag": "twplus",
+    "source": "https://raw.githubusercontent.com/kubohiroya/",
+    "color": "#000000",
+    "icon": "https://potentiamod.github.io/extensions/img/placeholder-icon.svg"
+  },
+  "extensions": [
+  {
+      "slug": "turbowarp-title-menu/refs/heads/main/dist/turbowarp-title-menu",
+      "id": "kubohiroyaturbowarptitlemenu",
+      "name": "TurboWarp Title Menu",
+      "description": "Reusable title, application menu, and DSL source storage controls for TurboWarp.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+	{
+      "slug": "turbowarp-visual-tracking/refs/heads/main/dist/visual-tracking",
+      "id": "kubohiroyavisualtracking",
+      "name": "TurboWarp Visual Tracking",
+      "description": "Initial scaffold for visual-tracking.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+  {
+      "slug": "turbowarp-runtime-expression/refs/heads/main/dist/runtime-expression",
+      "id": "kubohiroyaruntimeexpression",
+      "name": "Runtime Expression",
+      "description": "Safely evaluate JavaScript-like conditions over Temporary Variables runtime variables.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+  {
+      "slug": "turbowarp-time-space-sync/refs/heads/main/dist/time-space-sync",
+      "id": "kubohiroyatimespacesync",
+      "name": "TurboWarp Time Space Sync",
+      "description": "Optical time correspondence and camera placement calibration.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+	{
+      "slug": "turbowarp-uuid/refs/heads/main/dist/turbowarp-uuid",
+      "id": "kubohiroyauuid",
+      "name": "TurboWarp UUID",
+      "description": "Generate UUID v4/v7 and validate UUID strings in TurboWarp.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+	{
+      "slug": "turbowarp-photogrammetry/refs/heads/main/dist/photogrammetry",
+      "id": "kubohiroyaphotogrammetry",
+      "name": "TurboWarp Photogrammetry",
+      "description": "Initial scaffold for photogrammetry.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+	{
+      "slug": "turbowarp-react-islands/refs/heads/main/dist/turbowarp-react-islands",
+      "id": "kubohiroyareactislands",
+      "name": "TurboWarp React Islands",
+      "description": "Describe React islands from TurboWarp blocks for turbowarp-http-server HTML responses.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+	{
+      "slug": "turbowarp-3d-scene-runtime/refs/heads/main/dist/3d-scene-runtime",
+      "id": "kubohiroya3dsceneruntime",
+      "name": "TurboWarp 3D Scene Runtime",
+      "description": "Applies a 3D/AR scene description by dispatching its call plan to turbowarp-aframe and turbowarp-ar.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+  {
+      "slug": "turbowarp-diagnostic-overlay/refs/heads/main/dist/diagnostic-overlay",
+      "id": "kubohiroyadiagnosticoverlay",
+      "name": "Diagnostic Overlay",
+      "description": "Render structured diagnostics as safe SVG overlays on the TurboWarp stage",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+	{
+      "slug": "turbowarp-html/refs/heads/main/dist/turbowarp-html",
+      "id": "kubohiroyahtml",
+      "name": "TurboWarp HTML",
+      "description": "Build escaped HTML fragments with immutable reporter blocks.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+	{
+      "slug": "turbowarp-camera-calibration/refs/heads/main/dist/camera-calibration",
+      "id": "kubohiroyacameracalibration",
+      "name": "TurboWarp Camera Calibration",
+      "description": "Calibrate a shared Camera Source camera and publish its intrinsic calibration profile.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+	{
+      "slug": "turbowarp-text-lines/refs/heads/main/dist/text-lines",
+      "id": "kubohiroyatextlines",
+      "name": "Text Lines",
+      "description": "Count, read, and split text by lines in TurboWarp.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+	{
+      "slug": "turbowarp-yaml-json/refs/heads/main/dist/turbowarp-yaml-json",
+      "id": "kubohiroyayamljson",
+      "name": "TurboWarp YAML/JSON",
+      "description": "Safely parse or build YAML and JSON data with immutable reporter blocks.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+	{
+      "slug": "turbowarp-webusb-pasori/refs/heads/main/dist/webusb-pasori",
+      "id": "kubohiroyawebusbpasori",
+      "name": "WebUSB PaSoRi",
+      "description": "Read NFC card IDm and PMm values with Sony PaSoRi over WebUSB.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+	{
+      "slug": "turbowarp-camera-source/refs/heads/main/dist/camera-source",
+      "id": "kubohiroyacamerasource",
+      "name": "Camera Source",
+      "description": "Share one MediaDevices camera stream between TurboWarp extensions.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+  {
+      "slug": "turbowarp-document-data/refs/heads/main/dist/document-data",
+      "id": "kubohiroyadocumentdata",
+      "name": "Document Data",
+      "description": "Named HTML and Markdown document trees for TurboWarp and HTTP bodies.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+	{
+      "slug": "turbowarp-qr-display/refs/heads/main/dist/qr-display",
+      "id": "kubohiroyaqrdisplay",
+      "name": "QR Display",
+      "description": "Show any text as a QR code on a TurboWarp sprite.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+  {
+      "slug": "turbowarp-jsqr/refs/heads/main/dist/jsqr",
+      "id": "kubohiroyajsqr",
+      "name": "jsQR",
+      "description": "Read QR codes, including Structured Append sequences, from a shared TurboWarp camera source. Decodes with zxing-cpp.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+  {
+      "slug": "turbowarp-http-server/refs/heads/main/dist/turbowarp-http-server",
+      "id": "kubohiroyaturbowarphttpserver",
+      "name": "TurboWarp HTTP Server",
+      "description": "Connect TurboWarp blocks to an HTTP bridge server over WebSocket.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+	{
+      "slug": "turbowarp-extended-notification/refs/heads/main/dist/extended-notification",
+      "id": "kubohiroyaextendednotification",
+      "name": "Extended Notification",
+      "description": "Wait for custom notifications or key presses with optional timeouts.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+	{
+      "slug": "turbowarp-binary-data/refs/heads/main/dist/binary-data",
+      "id": "kubohiroyabinarydata",
+      "name": "Binary Data",
+      "description": "Store named binary data and expose immutable raw body snapshots.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+	{
+      "slug": "turbowarp-markdown/refs/heads/main/dist/turbowarp-markdown",
+      "id": "kubohiroyamarkdown",
+      "name": "TurboWarp Markdown",
+      "description": "Build Markdown documents with immutable reporter blocks.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+	{
+      "slug": "turbowarp-cloudflare-worker/refs/heads/main/dist/turbowarp-cloudflare-worker",
+      "id": "kubohiroyacloudflareworker",
+      "name": "TurboWarp Cloudflare Worker",
+      "description": "Cloudflare Workers generation blocks for turbowarp-http-server.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+	{
+      "slug": "turbowarp-named-data/refs/heads/main/dist/named-data",
+      "id": "kubohiroyanameddata",
+      "name": "Named Data",
+      "description": "Shared named-data references and provider registry for TurboWarp extensions.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+	{
+      "slug": "turbowarp-structured-data/refs/heads/main/dist/structured-data",
+      "id": "kubohiroyastructureddata",
+      "name": "Structured Data",
+      "description": "Named structured data with JSON/YAML codecs for TurboWarp and server compilation.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+	{
+      "slug": "turbowarp-named-functions/refs/heads/main/dist/turbowarp-named-functions",
+      "id": "kubohiroyanamedfunctions",
+      "name": "TurboWarp Named Functions",
+      "description": "Named JSON functions that scripts can call by name, synchronously or asynchronously.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+  {
+      "slug": "turbowarp-voice-chat/refs/heads/main/dist/turbowarp-voice-chat",
+      "id": "kubohiroyavoicechat",
+      "name": "TurboWarp Voice Chat",
+      "description": "Voice chat with an AI: OpenAI Realtime or browser speech, tools from blocks, and forced coffee breaks.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+  {
+      "slug": "turbowarp-teachable-machine/refs/heads/main/dist/teachable-machine",
+      "id": "kubohiroyatm",
+      "name": "Teachable Machine",
+      "description": "Use Teachable Machine pose, image, or audio models for recognition in TurboWarp.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+  {
+      "slug": "turbowarp-webrtc/refs/heads/main/dist/turbowarp-webrtc",
+      "id": "kubohiroyawebrtc",
+      "name": "WebRTC Manual Pairing",
+      "description": "Peer-to-peer DataChannel messaging for TurboWarp with manual pairing codes.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+  {
+      "slug": "turbowarp-webrtc-qrcode-pairing/refs/heads/main/dist/webrtc-qrcode-pairing",
+      "id": "kubohiroyawebrtcqrcodepairing",
+      "name": "TurboWarp WebRTC QRCode Pairing",
+      "description": "Exchanges WebRTC offers and answers by carrying them optically as QR codes.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+  {
+      "slug": "turbowarp-web-speech/refs/heads/main/dist/turbowarp-web-speech",
+      "id": "kubohiroyawebspeech",
+      "name": "TurboWarp Web Speech",
+      "description": "Speech recognition and speech synthesis in the browser with the Web Speech API.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+  {
+      "slug": "turbowarp-ar/refs/heads/main/dist/ar",
+      "id": "kubohiroyaar",
+      "name": "TurboWarp AR",
+      "description": "A TurboWarp extension for camera-source based AR target state.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+  {
+      "slug": "turbowarp-aframe/refs/heads/main/dist/turbowarp-aframe",
+      "id": "turbowarpaframe",
+      "name": "TurboWarp A Frame",
+      "description": "A TurboWarp extension for declarative A-Frame scene graphs.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+	{
+      "slug": "turbowarp-asset-cache/refs/heads/main/dist/asset-cache",
+      "id": "kubohiroyaassetcache",
+      "name": "Asset Cache",
+      "description": "Register, cache, display, and play image, audio, and runtime text assets in TurboWarp.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+  {
+      "slug": "turbowarp-asset-manager/refs/heads/main/dist/asset-manager",
+      "id": "kubohiroyaassetmanager",
+      "name": "Asset Manager",
+      "description": "Register, cache, display, and play image, audio, and runtime text assets in TurboWarp.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+  {
+      "slug": "turbowarp-kvs/refs/heads/main/dist/kvs",
+      "id": "kubohiroyakvs",
+      "name": "KVS",
+      "description": "A portable namespace and key value store for TurboWarp.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+  {
+      "slug": "turbowarp-async-input/refs/heads/main/dist/async-input",
+      "id": "kubohiroyaasyncinput",
+      "name": "Async Input",
+      "description": "Bind keyboard and current-sprite pointer input to Temporary Variables runtime variables.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+  {
+      "slug": "turbowarp-openai-realtime-api/refs/heads/main/dist/turbowarp-openai-realtime-api",
+      "id": "kubohiroyaopenairealtime",
+      "name": "TurboWarp OpenAI Realtime API",
+      "description": "Talk with the OpenAI Realtime API from TurboWarp through a localhost relay.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+    {
+      "slug": "turbowarp-jotai-adapter/refs/heads/main/dist/turbowarp-jotai-adapter",
+      "id": "kubohiroyajotaiadapter",
+      "name": "TurboWarp Jotai Adapter",
+      "description": "TurboWarp blocks for producing Jotai bridge JSON.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    },
+	{
+      "slug": "turbowarp-extension-template/refs/heads/main/dist/example-extension",
+      "id": "kubohiroyaexampleextension",
+      "name": "TurboWarp Example Extension",
+      "description": "A TypeScript-based TurboWarp extension.",
+      "by": [
+        {
+          "name": "Hiroya Kubo",
+          "link": "https://github.com/kubohiroya"
+        }
+      ]
+    }
+  ]
+}
