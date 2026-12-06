@@ -1,0 +1,93 @@
+{
+    "information": {
+        "name": "NeublaMod Extensions",
+        "tag": "neublamod",
+        "source": "https://github.com/kylekidscode/Nbmod-main.github.io"
+    },
+    "extensions": [
+        {
+            "slug": "NeublaModAdditions/neublamod-additons.js",
+            "id": "NeublaModAdditions",
+            "name": "NeublaMod additions",
+            "description": "A simple extension that adds some cool new blocks for NeublaMod (Original from ArkIDE).",
+            "image": "Neublamod/banner.svg",
+            "by": [
+                {
+                    "name": "kyle"
+                }
+            ]
+        },
+        {
+            "slug": "Colorplus/colorplus.js",
+            "id": "ColorPlus",
+            "name": "Color Plus",
+            "description": "Expansion to the Colors extension by jwklong from PenguinMod",
+            "image": "Neublamod/Colorplus.svg",
+            "by": [
+                {
+                    "name": "kyle"
+                }
+            ]
+        },
+        {
+            "slug": "Blocksandshapes/Blockshapes.js",
+            "id": "BlockShapes",
+            "name": "Block Shapes",
+            "description": "just shaped blocks",
+            "image": "Neublamod/Blockshapes.png",
+            "by": [
+                {
+                    "name": "kyle"
+                }
+            ]
+        },
+        {
+            "slug": "Utilities/Neublautilities.js",
+            "id": "NeublaUtilities",
+            "name": "Neubla Utilities",
+            "description": "Wonderful utility blocks! Created by Blocks from others users.",
+            "image": "Neublamod/unknown.svg",
+            "by": [
+                {
+                    "name": "kyle"
+                }
+            ]
+        },
+        {
+            "slug": "NeublaGpt/neublagpt.js",
+            "id": "NeublaGPT",
+            "name": "NeublaGPT",
+            "description": "A NebulaMod modification of GaiaGPT / logise1123's Pang AI with more prompts.",
+            "image": "Neublamod/NbGpt.png",
+            "by": [
+                {
+                    "name": "kyle"
+                }
+            ]
+        },
+        {
+            "slug": "Timersexpanded/timers.js",
+            "id": "TimersExpanded",
+            "name": "Timers Expanded",
+            "description": "More Timers!.",
+            "image": "Neublamod/Timersexpanded.jpg",
+            "by": [
+                {
+                    "name": "kyle"
+                }
+            ]
+        },
+        {
+            "slug": "100mColors/10m-palettes.js",
+            "id": "TenMillionColorPalettes",
+            "name": "10 million Color pallettes",
+            "description": "an extension with 100m colors.",
+            "image": "Neublamod/10mcolorpallettes.jpg",
+            "by": [
+                {
+                    "name": "kyle"
+                }
+            ]
+        }
+    ]
+}
