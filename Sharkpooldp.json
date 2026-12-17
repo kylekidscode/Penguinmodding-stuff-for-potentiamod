@@ -22,17 +22,17 @@
       "image": "https://sharkpool-sp.github.io/SharkPools-Extensions/extension-thumbs/Geometry-Dash-API.svg"
     },
     {
-      "slug": "code/stringMutilation",
-      "id": "stringMutilation",
-      "name": "String Mutilation",
+      "slug": "extension-code/Captchas.js",
+      "id": "SPcaptcha",
+      "name": "Captchas",
       "description": "Modify a string in various ways.",
-      "image": "thumbnail/stringMutilation.png"
+      "image": "https://sharkpool-sp.github.io/SharkPools-Extensions/extension-thumbs/Captchas.svg"
     },
     {
       "slug": "code/measurementFormat",
       "id": "measurementFormat",
       "name": "Measurement Format",
-      "description": "Convert and format units.",
+      "description": "Simple Client-Based Captchas, this does not promise 100% security",
       "image": "thumbnail/measurementFormat.svg"
     },
     {
