@@ -38,7 +38,7 @@
             "id": "BlockShapes",
             "name": "Block Shapes",
             "description": "just shaped blocks",
-            "image": "Neublamod/Blockshapes.png",
+            "image": "https://raw.githubusercontent.com/kylekidscode/Nb-mod-ExtensionsGallery/refs/heads/main/static/images/Neublamod/Blockshapes.png",
             "by": [
                 {
                     "name": "kyle",
@@ -63,7 +63,7 @@
             "id": "NeublaGPT",
             "name": "NeublaGPT",
             "description": "A NebulaMod modification of GaiaGPT / logise1123's Pang AI with more prompts.",
-            "image": "Neublamod/NbGpt.png",
+            "image": "https://raw.githubusercontent.com/kylekidscode/Nb-mod-ExtensionsGallery/refs/heads/main/static/images/Neublamod/NbGpt.png",
             "by": [
                 {
                     "name": "kyle",
@@ -76,7 +76,7 @@
             "id": "TimersExpanded",
             "name": "Timers Expanded",
             "description": "More Timers!.",
-            "image": "Neublamod/Timersexpanded.jpg",
+            "image": "https://raw.githubusercontent.com/kylekidscode/Nb-mod-ExtensionsGallery/refs/heads/main/static/images/Neublamod/Timersexpanded.jpg",
             "by": [
                 {
                     "name": "kyle",
