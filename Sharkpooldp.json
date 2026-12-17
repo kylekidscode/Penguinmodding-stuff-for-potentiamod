@@ -8,18 +8,18 @@
   },
   "extensions": [
     {
-      "slug": "code/spriteController",
-      "id": "spriteController",
-      "name": "Sprite Controller",
-      "description": "Control or send events to sprites.",
-      "image": "thumbnail/spriteController.svg"
+      "slug": "extension-code/Scratch-Utilities.js",
+      "id": "SPscratchUtilities",
+      "name": "Scratch Utilities",
+      "description": "Blocks for fetching Scratch statistics and assets, inspired by NexusKitten's S-Grab",
+      "image": "https://sharkpool-sp.github.io/SharkPools-Extensions/extension-thumbs/Scratch-Utilities.svg"
     },
     {
-      "slug": "code/sweetAlert2",
-      "id": "sweetAlert2",
-      "name": "Sweet Alerts",
-      "description": "Display customizable alerts and popups.",
-      "image": "thumbnail/sweetAlert2.svg"
+      "slug": "extension-code/Geometry-Dash-API.js",
+      "id": "GDapiSP",
+      "name": "Geometry Dash API",
+      "description": "Fetch statistics and information from Geometry Dash. Deprecated, expect incorrect values.",
+      "image": "https://sharkpool-sp.github.io/SharkPools-Extensions/extension-thumbs/Geometry-Dash-API.svg"
     },
     {
       "slug": "code/stringMutilation",
