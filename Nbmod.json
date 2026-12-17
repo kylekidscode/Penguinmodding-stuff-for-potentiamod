@@ -2,7 +2,7 @@
     "information": {
         "name": "NeublaMod Extensions",
         "tag": "neublamod",
-        "source": "https://githubusercontent.com/kylekidscode/Nb-mod-ExtensionsGallery/tree/main/static/Extensions/Nbmod/",
+        "source": "https://raw.githubusercontent.com/kylekidscode/Nb-mod-ExtensionsGallery/tree/main/static/Extensions/Nbmod/",
         "color": "#330044",
         "icon": "https://raw.githubusercontent.com/kylekidscode/Nbmod-main.github.io/refs/heads/develop/src/lib/libraries/extensions/Neublamod/Nbmodsmall.svg"
     },
