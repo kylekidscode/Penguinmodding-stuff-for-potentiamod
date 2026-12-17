@@ -51,6 +51,7 @@
       "id": "save",
       "name": "Save Data",
       "description": "Extremely easy way to save data.",
+	  "image": "https://snail-ide.js.org/static/assets/14ea6745b6f8a3c8e3cb4d3392f04573.svg",
       "by": [
         {
           "name": "Mr_rudy",
@@ -75,6 +76,7 @@
       "slug": "iss",
       "id": "iss",
       "name": "ISS",
+	  "image": "https://snail-ide.js.org/static/assets/4f12d87fa06425a1e578ef49bc63a6be.jpg",
       "description": "Get the latitude and longitude of the International Space Station",
       "by": [
         {
@@ -88,6 +90,7 @@
       "id": "browserandosinfo",
       "name": "Browser & OS Information",
       "description": "Get information about the user's browser and operating system",
+	  "image": "https://snail-ide.js.org/static/assets/a5e2b9116ac3d90aed7a1e56c52d9fbd.png",
       "by": [
         {
           "name": "redspacecat",
@@ -100,6 +103,7 @@
       "id": "urlinfo",
       "name": "URL Information",
       "description": "Get information about the URL",
+	  "image": "https://snail-ide.js.org/static/assets/e3338448c7b3e3a019ac707a3bcd5762.png",
       "by": [
         {
           "name": "redspacecat",
