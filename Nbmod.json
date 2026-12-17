@@ -9,10 +9,10 @@
     "extensions": [
         {
             "slug": "NeublaModAdditions/neublamod-additons.js",
-            "id": "NeublaModAdditions",
+            "id": "Nbmodadditions",
             "name": "NeublaMod additions",
             "description": "A simple extension that adds some cool new blocks for NeublaMod (Original from ArkIDE).",
-            "image": "Neublamod/banner.svg",
+            "image": "https://raw.githubusercontent.com/kylekidscode/Nb-mod-ExtensionsGallery/refs/heads/main/static/images/Neublamod/banner.svg",
             "by": [
                 {
                     "name": "kyle"
@@ -21,10 +21,10 @@
         },
         {
             "slug": "Colorplus/colorplus.js",
-            "id": "ColorPlus",
+            "id": "jwklongColorPlus",
             "name": "Color Plus",
             "description": "Expansion to the Colors extension by jwklong from PenguinMod",
-            "image": "Neublamod/Colorplus.svg",
+            "image": "https://raw.githubusercontent.com/kylekidscode/Nb-mod-ExtensionsGallery/refs/heads/main/static/images/Neublamod/Colorplus.svg",
             "by": [
                 {
                     "name": "kyle"
