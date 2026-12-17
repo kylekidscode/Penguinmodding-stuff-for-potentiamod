@@ -855,6 +855,55 @@
           "name": "ObscuraPH"
         }
       ]
+    },
+    {
+      "slug": "extension-code/Scratch-Utilities.js",
+      "id": "SPscratchUtilities",
+      "name": "Scratch Utilities",
+      "description": "Blocks for fetching Scratch statistics and assets, inspired by NexusKitten's S-Grab",
+      "image": "https://sharkpool-sp.github.io/SharkPools-Extensions/extension-thumbs/Scratch-Utilities.svg"
+    },
+    {
+      "slug": "extension-code/Geometry-Dash-API.js",
+      "id": "GDapiSP",
+      "name": "Geometry Dash API",
+      "description": "Fetch statistics and information from Geometry Dash. Deprecated, expect incorrect values.",
+      "image": "https://sharkpool-sp.github.io/SharkPools-Extensions/extension-thumbs/Geometry-Dash-API.svg"
+    },
+    {
+      "slug": "extension-code/Captchas.js",
+      "id": "SPcaptcha",
+      "name": "Captchas",
+      "description": "Modify a string in various ways.",
+      "image": "https://sharkpool-sp.github.io/SharkPools-Extensions/extension-thumbs/Captchas.svg"
+    },
+    {
+      "slug": "extension-code/Money-Utilities.js",
+      "id": "SPmoney",
+      "name": "Money Utilities",
+      "description": "Convert Currencies and get Currency Information",
+      "image": "https://sharkpool-sp.github.io/SharkPools-Extensions/extension-thumbs/Money-Utilities.svg"
+    },
+    {
+      "slug": "extension-code/Particle-Tools.js",
+      "id": "ParticleToolsSP",
+      "name": "Particle Tools",
+      "description": "Tools that make creating Particle Systems easy",
+      "image": "https://sharkpool-sp.github.io/SharkPools-Extensions/extension-thumbs/Particle-Tools.svg"
+    },
+    {
+      "slug": "extension-code/Tune-Shark.js",
+      "id": "SPtuneShark",
+      "name": "Tune Shark (Legacy)",
+      "description": "Outdated Sound Engine for playing sounds. Please use Tune Shark V3",
+      "image": "https://sharkpool-sp.github.io/SharkPools-Extensions/extension-thumbs/Tune-Shark.svg"
+    },
+    {
+      "slug": "extension-code/Better-Input.js",
+      "id": "BetterInputSP",
+      "name": "Better Input",
+      "description": "Expansion of the 'Ask and Wait' Block. Deprecated, please use Popup-Phoenix",
+      "image": "https://sharkpool-sp.github.io/SharkPools-Extensions/extension-thumbs/Better-Input.svg"
     }
   ]
-    }
+}
