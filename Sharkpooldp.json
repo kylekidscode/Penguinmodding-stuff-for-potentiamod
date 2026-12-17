@@ -29,60 +29,32 @@
       "image": "https://sharkpool-sp.github.io/SharkPools-Extensions/extension-thumbs/Captchas.svg"
     },
     {
-      "slug": "code/measurementFormat",
-      "id": "measurementFormat",
-      "name": "Measurement Format",
-      "description": "Simple Client-Based Captchas, this does not promise 100% security",
-      "image": "thumbnail/measurementFormat.svg"
+      "slug": "extension-code/Money-Utilities.js",
+      "id": "SPmoney",
+      "name": "Money Utilities",
+      "description": "Convert Currencies and get Currency Information",
+      "image": "https://sharkpool-sp.github.io/SharkPools-Extensions/extension-thumbs/Money-Utilities.svg"
     },
     {
-      "slug": "code/speechSynthesis",
-      "id": "speechSynthesis",
-      "name": "Speech Synthesis",
-      "description": "Play and customize TTS audio.",
-      "image": "thumbnail/speechSynthesis.svg"
+      "slug": "extension-code/Particle-Tools.js",
+      "id": "ParticleToolsSP",
+      "name": "Particle Tools",
+      "description": "Tools that make creating Particle Systems easy",
+      "image": "https://sharkpool-sp.github.io/SharkPools-Extensions/extension-thumbs/Particle-Tools.svg"
     },
     {
-      "slug": "code/nasaMediaSearch",
-      "id": "nasaMediaSearch",
-      "name": "Nasa Media Search",
-      "description": "Search for images on Nasa's public database.",
-      "image": "thumbnail/nasaMediaSearch.svg"
+      "slug": "extension-code/Tune-Shark.js",
+      "id": "SPtuneShark",
+      "name": "Tune Shark (Legacy)",
+      "description": "Outdated Sound Engine for playing sounds. Please use Tune Shark V3",
+      "image": "https://sharkpool-sp.github.io/SharkPools-Extensions/extension-thumbs/Tune-Shark.svg"
     },
     {
-      "slug": "code/potatoExtension",
-      "id": "potatoExtension",
-      "name": "Potato Extension",
-      "description": "yummy potatoes 🥔",
-      "image": "thumbnail/potatoExtension.svg"
-    },
-    {
-      "slug": "code/poopExtension",
-      "id": "poopExtension",
-      "name": "Poop Extension",
-      "description": "The best poop ever!",
-      "image": "thumbnail/poopExtension.svg"
-    },
-    {
-      "slug": "code/subwaySurfers",
-      "id": "subwaySurfers",
-      "name": "Subway Surfers",
-      "description": "Watch Subway Surfers while you're coding. Multitask!",
-      "image": "thumbnail/subwaySurfers.png"
-    },
-    {
-      "slug": "code/posenet2scratch",
-      "id": "posenet2scratch",
-      "name": "Posenet2Scratch",
-      "description": "Detect human poses fast using a webcam.",
-      "image": "thumbnail/posenet2scratch.png"
-    },
-    {
-      "slug": "code/facemesh2scratch",
-      "id": "facemesh2scratch",
-      "name": "Facemesh2Scratch",
-      "description": "Get human faces as meshes using a webcam.",
-      "image": "https://potentiamod.github.io/static/assets/be75af85f41e520a62d0b7167ac1cb36.png"
+      "slug": "extension-code/Better-Input.js",
+      "id": "BetterInputSP",
+      "name": "Better Input",
+      "description": "Expansion of the 'Ask and Wait' Block. Deprecated, please use Popup-Phoenix",
+      "image": "https://sharkpool-sp.github.io/SharkPools-Extensions/extension-thumbs/Better-Input.svg"
     }
   ]
 }
