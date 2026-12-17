@@ -1,8 +1,8 @@
 {
   "information": {
     "name": "sharkpool",
-    "tag": "sharkpool"
-    "source": "https://sharkpool-sp.github.io/SharkPools-Extensions/"
+    "tag": "sharkpool",
+    "source": "https://sharkpool-sp.github.io/SharkPools-Extensions/",
     "color": "#0004e2",
     "icon": "https://potentiamod.github.io/extensions/img/icons/sharkpool.svg"
   },
