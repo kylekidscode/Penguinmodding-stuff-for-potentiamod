@@ -2,7 +2,9 @@
   "information": {
     "name": "...",
     "tag": "sharkpool"
-    "source": "https://sharkpools-extensions.vercel.app/"
+    "source": "https://sharkpool-sp.github.io/SharkPools-Extensions/"
+    "color": "#0004e2",
+    "icon": "https://potentiamod.github.io/extensions/img/icons/sharkpool.svg"
   },
   "extensions": [
     {
