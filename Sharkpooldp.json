@@ -2,6 +2,7 @@
   "information": {
     "name": "...",
     "tag": "sharkpool"
+    "source": "https://sharkpools-extensions.vercel.app/"
   },
   "extensions": [
     {
