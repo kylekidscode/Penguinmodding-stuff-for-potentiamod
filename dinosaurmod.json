@@ -11,6 +11,7 @@
         "name": "Site Runtime",
         "slug": "extensions/webextension",
         "id": "webextension",
+		"image": "https://gabsthecuriouskid.github.io/DinosaurModExtensions/images/site-runtime.png",
         "description": "A Combined version of multiple extensions: Packager Applications & AdaBrowser",
         "by": [
         {
@@ -36,6 +37,7 @@
         "name": "GitHub API",
         "slug": "extensions/github-api",
         "id": "github-api",
+		"image": "https://gabsthecuriouskid.github.io/DinosaurModExtensions/images/githubapi.png",
         "description": "Fetch IDs, Description, etc. from Repositories, Users and Organizations.",
         "by": [
         {
@@ -86,6 +88,7 @@
         "name": "Useless Blocks",
         "slug": "extensions/Useless_Blocks",
         "id": "Useless_Blocks",
+		"image": "https://gabsthecuriouskid.github.io/DinosaurModExtensions/images/Useless_Blocks.png",
         "description": "No description available.",
 		"by": [
         {
