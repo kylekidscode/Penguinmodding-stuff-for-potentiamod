@@ -79,7 +79,7 @@
       "id": "facemesh2scratch",
       "name": "Facemesh2Scratch",
       "description": "Get human faces as meshes using a webcam.",
-      "image": "thumbnail/facemesh2scratch.png"
+      "image": "https://potentiamod.github.io/static/assets/be75af85f41e520a62d0b7167ac1cb36.png"
     }
   ]
 }
