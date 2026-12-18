@@ -111,6 +111,19 @@
       ]
     },
     {
+      "name": "Numberblocks Extension",
+      "slug": "extensions/numberblocks.js",
+      "id": "numberblocks",
+      "image": "https://raw.githubusercontent.com/GabsTheCuriousKid/FirstExtension/refs/heads/main/images/numberblocks.png",
+      "description": "a numberblocks extension.",
+      "by": [
+        {
+          "name": "MrIncredibleMaker",
+          "link": "https://github.com/GabsTheCuriousKid"
+        }
+      ]
+    },
+    {
       "name": "DinosaurMod Blocks",
       "slug": "extensions/dinosaurmodextras.js",
       "id": "EXTRADINOSAURMODS",
