@@ -94,7 +94,7 @@
         {
           "name": "Jambs / jlgri",
           "link": "https://www.youtube.com/channel/UCJzRC3HsauioZoc9vKC6W4g"
-        }
+		}
       ]
     },
     {
@@ -102,6 +102,17 @@
         "slug": "extensions/DOGS.js",
         "id": "DOGS",
         "description": "Blocks related to dogs.",
+        "by": [
+        {
+          "name": "MrIncredibleMaker",
+          "link": "https://github.com/GabsTheCuriousKid"
+	},
+    {
+        "name": "DinosaurMod Blocks",
+        "slug": "extensions/dinosaurmodextras.js",
+        "id": "EXTRADINOSAURMODS",
+		"image": "https://gabsthecuriouskid.github.io/DinosaurModExtensions/images/dinosaurmodextras.png",
+        "description": "Extra Blocks.",
         "by": [
         {
           "name": "MrIncredibleMaker",
