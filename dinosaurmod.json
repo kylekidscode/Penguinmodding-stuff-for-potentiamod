@@ -24,7 +24,7 @@
       "name": "Keys+",
       "slug": "extensions/keys-plus-extension.js",
       "id": "keys-plus-extension",
-      "image": "icons/keysPlus.png",
+      "image": "https://raw.githubusercontent.com/Dinosaurmod/extensions/refs/heads/main/src/icons/keysPlus.png",
       "description": "Detect more keys when they are pressed or hit and make certain keys typable.",
       "by": [
         {
@@ -50,7 +50,7 @@
       "name": "Python",
       "slug": "extensions/python.js",
       "id": "python",
-      "image": "icons/python.png",
+      "image": "https://dinosaurmod.github.io/static/assets/3ce58670d914ed3a4b9e00882c84e5eb.png",
       "description": "Run your own custom code written in Python using Pyodide!",
       "by": [
         {
@@ -63,7 +63,7 @@
       "name": "Lua",
       "slug": "extensions/lua.js",
       "id": "lua",
-      "image": "icons/lua.png",
+      "image": "https://dinosaurmod.github.io/static/assets/8f564e10362a03eb698688025ebb192b.png",
       "description": "Run your own custom code written in Lua using Fengari!",
       "by": [
         {
