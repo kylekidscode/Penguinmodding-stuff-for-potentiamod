@@ -2,14 +2,14 @@
   "information": {
     "name": "DinosaurMod",
     "tag": "dm",
-    "source": "https://raw.githubusercontent.com/Dinosaurmod/extensions/refs/heads/main/src/",
+    "source": "https://raw.githubusercontent.com/GabsTheCuriousKid/FirstExtension/tree/main/extensions/",
     "color": "#80f41a",
     "icon": "https://potentiamod.github.io/extensions/img/icons/dinosaurmod.svg"
   },
   "extensions": [
     {
         "name": "Site Runtime",
-        "slug": "extensions/webextension",
+        "slug": "extensions/webextension.js",
         "id": "webextension",
 		"image": "https://gabsthecuriouskid.github.io/DinosaurModExtensions/images/site-runtime.png",
         "description": "A Combined version of multiple extensions: Packager Applications & AdaBrowser",
@@ -22,7 +22,7 @@
     },
     {
         "name": "Keys+",
-        "slug": "extensions/keys-plus-extension",
+        "slug": "extensions/keys-plus-extension.js",
         "id": "keys-plus-extension",
         "image": "icons/keysPlus.png",
         "description": "Detect more keys when they are pressed or hit and make certain keys typable.",
@@ -35,7 +35,7 @@
     },
     {
         "name": "GitHub API",
-        "slug": "extensions/github-api",
+        "slug": "extensions/github-api.js",
         "id": "github-api",
 		"image": "https://gabsthecuriouskid.github.io/DinosaurModExtensions/images/githubapi.png",
         "description": "Fetch IDs, Description, etc. from Repositories, Users and Organizations.",
@@ -48,7 +48,7 @@
     },
     {
         "name": "Python",
-        "slug": "extensions/python",
+        "slug": "extensions/python.js",
         "id": "python",
 		"image": "icons/python.png",
         "description": "Run your own custom code written in Python using Pyodide!",
@@ -61,7 +61,7 @@
     },
     {
         "name": "Lua",
-        "slug": "extensions/lua",
+        "slug": "extensions/lua.js",
         "id": "lua",
 		"image": "icons/lua.png",
         "description": "Run your own custom code written in Lua using Fengari!",
@@ -74,7 +74,7 @@
     },
 	{
         "name": "Typable Tab Key",
-        "slug": "extensions/typable-tab-character",
+        "slug": "extensions/typable-tab-character.js",
         "id": "typable-tab-character",
         "description": "This Extension was replaced by the Keys+ Extension. Gives the ability of typing the tab character.",
         "by": [
@@ -86,7 +86,7 @@
     },
     {
         "name": "Useless Blocks",
-        "slug": "extensions/Useless_Blocks",
+        "slug": "extensions/Useless_Blocks.js",
         "id": "Useless_Blocks",
 		"image": "https://gabsthecuriouskid.github.io/DinosaurModExtensions/images/Useless_Blocks.png",
         "description": "No description available.",
@@ -99,7 +99,7 @@
     },
     {
         "name": "Dogs",
-        "slug": "extensions/DOGS",
+        "slug": "extensions/DOGS.js",
         "id": "DOGS",
         "description": "Blocks related to dogs.",
         "by": [
